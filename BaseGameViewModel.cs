@@ -1,14 +1,31 @@
-﻿using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
 using Microsoft.Maui.Graphics;
 using System;
+using System.Collections.ObjectModel;
 
 namespace SuzerainSaveEditor
 {
     public partial class BaseGameViewModel : BaseViewModel
     {
-        public BaseGameViewModel(SaveGameState saveGameState) : base(saveGameState)
+        public BaseGameViewModel(SaveGameState saveGameState, SaveDirectoryService saveDirectoryService) : base(saveGameState, saveDirectoryService)
         {
+            ExhaustiveGroups = new ObservableCollection<ExhaustiveListGroup>(ExhaustiveListCatalog.Load("SuzerainSaveEditor.Data.BaseGameExhaustiveCatalog.json").Select(group =>
+                new ExhaustiveListGroup(group.Name, group.Subtext,
+                    group.Variables.Select(variable => new ExhaustiveListVariable(variable.Key, variable.Subtext, variable.Type, OnExhaustiveValueChanged)))));
+            LoadCurrentDocument();
         }
+
+        public ObservableCollection<ExhaustiveListGroup> ExhaustiveGroups { get; }
+
+        [ObservableProperty] private string _exhaustiveSearchText = string.Empty;
+        [ObservableProperty] private bool _isExhaustiveExpanded;
+        [ObservableProperty] private string _exhaustiveSaveStatus = "Load a save file to edit available variables.";
+
+        partial void OnExhaustiveSearchTextChanged(string value) => ApplyExhaustiveFilter();
+
+        [RelayCommand]
+        private void ToggleExhaustiveList() => IsExhaustiveExpanded = !IsExhaustiveExpanded;
 
         // Core & Opinion
         [ObservableProperty] 
@@ -73,6 +90,7 @@ namespace SuzerainSaveEditor
 
         protected override void LoadDataToProperties()
         {
+            LoadExhaustiveValues();
             GameTurn = GetIntValue("Game.Turn");
             GovernmentBudget = GetIntValue("BaseGame.GovernmentBudget");
             PersonalWealth = GetIntValue("BaseGame.PersonalWealth");
@@ -123,6 +141,51 @@ namespace SuzerainSaveEditor
                 && GetBoolValue("BaseGame.Situation_Military_ModernisedAirForce");
             
             UpdateBudgetWarning();
+        }
+
+        private void LoadExhaustiveValues()
+        {
+            var availableCount = 0;
+            foreach (var variable in ExhaustiveGroups.SelectMany(group => group.AllVariables))
+            {
+                object? value = null;
+                if (_saveData != null && _saveData.TryGetValue(variable.Key, out var found)) value = found;
+                variable.Load(value);
+                if (variable.IsAvailable) availableCount++;
+            }
+
+            ExhaustiveSaveStatus = _saveData == null
+                ? "Load a save file to edit available variables."
+                : availableCount == 0
+                    ? "This save does not contain the listed Base Game variables."
+                    : $"{availableCount} listed variables are available in this save.";
+        }
+
+        private void ApplyExhaustiveFilter()
+        {
+            foreach (var group in ExhaustiveGroups) group.ApplyFilter(ExhaustiveSearchText);
+        }
+
+        private void OnExhaustiveValueChanged(ExhaustiveListVariable variable, object value)
+        {
+            if (_saveData == null || !_saveData.ContainsKey(variable.Key)) return;
+            if (value is bool boolean)
+            {
+                _saveData[variable.Key] = boolean;
+                variable.SetValid(true);
+            }
+            else if (_saveGameService.TryParsePrimitiveValue((string)value, out var parsed))
+            {
+                _saveData[variable.Key] = parsed;
+                variable.SetValid(true);
+            }
+            else
+            {
+                variable.SetValid(false);
+                return;
+            }
+
+            _saveGameState.NotifyDataChanged();
         }
 
         partial void OnGovernmentBudgetChanged(int? value)

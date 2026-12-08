@@ -11,8 +11,9 @@ public partial class RawSaveViewModel : BaseViewModel
     private bool _updatingEntries;
     private Dictionary<string, object>? _entriesDocument;
 
-    public RawSaveViewModel(SaveGameState saveGameState) : base(saveGameState)
+    public RawSaveViewModel(SaveGameState saveGameState, SaveDirectoryService saveDirectoryService) : base(saveGameState, saveDirectoryService)
     {
+        LoadCurrentDocument();
     }
 
     public ObservableCollection<RawSaveEntry> FilteredEntries { get; } = new();

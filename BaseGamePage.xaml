@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:local="clr-namespace:SuzerainSaveEditor"
@@ -189,6 +189,53 @@
                         <Label Grid.Row="2" Grid.Column="0" Text="Modernize Air Force" VerticalOptions="Center"/>
                         <Switch Grid.Row="2" Grid.Column="1" IsToggled="{Binding Turn06SnOModernisationAirforce}" />
                     </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Exhaustive Base Game variable editor -->
+            <Border Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto" ColumnSpacing="10">
+                        <Label Grid.Row="0" Grid.Column="0" Text="Exhaustive List" FontAttributes="Bold" FontSize="18" VerticalOptions="Center" />
+                        <Button Grid.Row="0" Grid.Column="1" Text="Expand / Collapse" Command="{Binding ToggleExhaustiveListCommand}" />
+                        <Label Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" Text="Self-Edit, Unlabelled variables" FontSize="10" TextColor="Blue" />
+                    </Grid>
+
+                    <VerticalStackLayout IsVisible="{Binding IsExhaustiveExpanded}" Spacing="10">
+                        <SearchBar Placeholder="Search variable names..." Text="{Binding ExhaustiveSearchText}" />
+                        <Label Text="{Binding ExhaustiveSaveStatus}" FontSize="12" TextColor="DarkGoldenrod" />
+                        <VerticalStackLayout BindableLayout.ItemsSource="{Binding ExhaustiveGroups}" Spacing="12">
+                            <BindableLayout.ItemTemplate>
+                                <DataTemplate x:DataType="local:ExhaustiveListGroup">
+                                    <VerticalStackLayout IsVisible="{Binding IsVisible}" Spacing="5">
+                                        <Label Text="{Binding Name}" FontAttributes="Bold" FontSize="16" />
+                                        <Label Text="{Binding Subtext}" FontSize="10" TextColor="Gray" IsVisible="{Binding HasSubtext}" />
+                                        <VerticalStackLayout BindableLayout.ItemsSource="{Binding VisibleVariables}" Margin="16,0,0,0" Spacing="5">
+                                            <BindableLayout.ItemTemplate>
+                                                <DataTemplate x:DataType="local:ExhaustiveListVariable">
+                                                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10" Padding="0,2">
+                                                        <VerticalStackLayout Grid.Column="0" VerticalOptions="Center" Spacing="1">
+                                                            <Label Text="{Binding Key}" FontSize="12" />
+                                                            <Label Text="{Binding Subtext}" FontSize="10" TextColor="Gray" IsVisible="{Binding HasSubtext}" />
+                                                            <Label Text="{Binding AvailabilityText}" FontSize="10" TextColor="DarkGoldenrod" IsVisible="{Binding IsUnavailable}" />
+                                                        </VerticalStackLayout>
+                                                        <Entry Grid.Column="1" WidthRequest="120" Keyboard="Numeric" Text="{Binding ValueText, Mode=TwoWay}" IsEnabled="{Binding IsAvailable}" TextColor="{Binding IsValid, Converter={StaticResource InverseBoolConverter}}">
+                                                            <Entry.Triggers>
+                                                                <DataTrigger TargetType="Entry" Binding="{Binding IsBoolean}" Value="True">
+                                                                    <Setter Property="IsVisible" Value="False" />
+                                                                </DataTrigger>
+                                                            </Entry.Triggers>
+                                                        </Entry>
+                                                        <Switch Grid.Column="1" IsToggled="{Binding BooleanValue, Mode=TwoWay}" IsVisible="{Binding IsBoolean}" IsEnabled="{Binding IsAvailable}" />
+                                                    </Grid>
+                                                </DataTemplate>
+                                            </BindableLayout.ItemTemplate>
+                                        </VerticalStackLayout>
+                                    </VerticalStackLayout>
+                                </DataTemplate>
+                            </BindableLayout.ItemTemplate>
+                        </VerticalStackLayout>
+                    </VerticalStackLayout>
                 </VerticalStackLayout>
             </Border>
 

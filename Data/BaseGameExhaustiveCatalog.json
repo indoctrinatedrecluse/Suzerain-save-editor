@@ -1,0 +1,2419 @@
+[
+  {
+    "name": "Money & Opinion",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.GovernmentBudget",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.PersonalWealth",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "HUD Stat Limits",
+    "subtext": "Now you can use HUDStat to edit the max. amount of budget and personal wealth",
+    "variables": [
+      {
+        "key": "BaseGame.Sordland_HUDStat_GovernmentBudget_Min",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Sordland_HUDStat_GovernmentBudget_Max",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Sordland_HUDStat_PersonalWealth_Min",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Sordland_HUDStat_PersonalWealth_Max",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Opinion & Relationships",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Public_Opinion",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Bludish_Opinion",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Country_Unrest",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Franc_Opinion",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Monica_Opinion",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Lucian_Opinion",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Deana_Loved",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Deana_Opinion",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Ewald_Discontent",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Ewald_Neutral",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Ewald_Friendly",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Iosef_Enemy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Valken_Enemy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Lucian_Enemy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Marcel_Enemy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Walter_Enemy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Nia_Opposition",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Petr_Support",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Serge_Friend",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Serge_Acquaintance",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Serge_GoodLuckCharm",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Serge_TalkSoured",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Monica_Divorce",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Monica_DivorceAfterElection",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Inclination",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Malenyevist",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Sollist",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Democratic",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Government",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGameIsolated.Turn10_A_NumberOfResignations",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Capitalist",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Healthcare",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Education",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.EconomyDirection_Scale",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.RuralDevelopment_Interest",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.SignedBillCount",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.VetoedBillCount",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Assembly & Court vote & USP",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Faction_USP_AgainstProposal",
+        "subtext": "for Articles 6 & 7",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Amendment_USP_Gloria_Convinced",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Faction_USP_Obstructionist",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Albin_Convinced",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Gloria_Convinced",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "GameCondition.Turn04_A_Convince_Gloria",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "GameCondition.Turn04_A_Convince_Albin",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Assembly_Vote",
+        "subtext": "Bounds 166/179/225",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_VoteCount_Independents_1",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_VoteCount_NFP",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_VoteCount_PFJP_RictersWing",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_VoteCount_PFJP_Undecided",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_VoteCount_USP_AlbinsWing",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_VoteCount_USP_GloriasWing",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_VoteCount_USP_Undecided",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "GameCondition.Turn07_A_ConvinceIsabel",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Reform_Isabel_Convinced",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn07_A_Isabel_Opinion",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "GameCondition.Turn07_A_ConvinceHeron",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Court_Vote",
+        "subtext": "Bounds 6/8",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Enable_Congress",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "GameCondition.Turn10_A_Congress",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn10_PartyCongress_Won",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn10_PartyCongress_Lost",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn10_PartyCongress_FormNewParty",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn10_PartyCongress_Retired",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn10_PartyCongress_JoinedOtherParty",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Faction_NFP_Destroyed",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Faction_OldGuard_Content",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Faction_OldGuard_Destroyed",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Faction_Oligarchs_Ally",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Faction_Oligarchs_Content",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Faction_Oligarchs_Destroyed",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Faction_Oligarchs_Enemy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Faction_Oligarchs_KorontiLeader",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Faction_PFJP_Destroyed",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Faction_Reformists_Content",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Elections",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Election_Ending_Vote",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Ending_Vote_Nationalists",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Ending_Vote_Conservatives",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Ending_Vote_Liberals",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Ending_Vote_Centrists",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Ending_Vote_Socialists",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Ending_Vote_Bludish",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Election outcomes",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Epilogue_Election_Win",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Epilogue_Election_Lose",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Epilogue_Election_Death",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn11_Election_AssassinationHappened",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Decision_Turn09_Election_DontRig",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Decision_Turn09_Election_Rig",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Presidential successors",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Epilogue_NewPresident_Lileas",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Epilogue_NewPresident_Frens",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Epilogue_NewPresident_Manoly",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Epilogue_NewPresident_Kesaro",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Epilogue_NewPresident_Remus",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Epilogue_NewPresident_PeoplesFront",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Corruption and leaked scandals",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Corruption",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandals_Severity",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Enable_LeakedScandals",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Individual corruption scandals",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.LeakedScandal_MarcelKoronti_MediaDeal",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_MarcelKoronti_TipOffInvestigation",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_WalterTusk_UnderhallBribe",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_WalterTusk_BailOutBusinesses",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_WalterTusk_TaxCutLargeCorp",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_AlbinClavin_Bribe",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_AlbinClavin_BribeSelectedVP",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_GusManger_UnderhallCollusion",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_FrensRicter_Bribe",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_FrensRicter_TaurusBribe",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_HeronGaraci_Bribe",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_PrivatizationShares_MarcelKoronti",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_PrivatizationShares_WalterTusk",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_PrivatizationShares_Both",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_Franc_StateUniversity",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_HiddenFunding_RedYouth",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_HiddenFunding_YoungSords",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Witnesses and testimony",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.LeakedScandal_Testify_ACP",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_Testify_Oligarchs",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_Testify_Lucian",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_Testify_Karl",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LeakedScandal_Testify_Heron",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Constitutional provisions",
+    "subtext": "",
+    "variables": []
+  },
+  {
+    "name": "Presidential powers",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Reform_Law_Decrees_Default",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Decrees_Removed",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Decrees_Stronger",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Decrees_Weaker",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Veto_Default",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Veto_Limited",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Veto_Loophole",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Veto_Removed",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_TermLimits_2",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_TermLimits_Default",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Presidential impeachment",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Reform_Law_Impeachment_Assembly",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Impeachment_Default",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Impeachment_Harder",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Impeachment_Removed",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Judicial powers",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Reform_Law_Amendment_NoCourt",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Judges_Impeachment_Assembly",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Judges_Impeachment_Default",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Judges_Impeachment_President",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Electoral threshold",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Reform_Law_Threshold_3",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Threshold_8",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Threshold_15",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Threshold_Default",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Member of Honour",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Reform_Law_Honorary_Abolished",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Honorary_Default",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Honorary_NoImmunity",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Honorary_Presidents",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Appointment of ministers",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Reform_Law_Ministers_Assembly",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Ministers_ConfidenceVote",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Law_Ministers_Default",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Reform success",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Reform_Reform_AssemblyVote_LostBy1",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Reform_AssemblyVote_Success",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Reform_Court_Success",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Reform_Heron_Convinced",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Reform_Heron_PromisedChiefJustice",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Reform_Heron_Threatened",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Reform_NFP_Convinced",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_Reform_PFJP_Convinced",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Presidential decrees",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Reform_PresiPower_Strong_CapitalPunishment",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Strong_GunRights",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Strong_PurgeGeneralStaff",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Strong_RelocationToRural",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Strong_RemoveBankIndependence",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Strong_RemoveReligiousSymbols",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Default_AmnestyForPoliticalPrisoners",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Default_DeSollinisation",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Default_GenderEqualityInEducation",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Default_PrivatePrisons",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Default_RuralEducationInstitutes",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Weak_FairTradeCommission",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Weak_FreeMedicine",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Weak_LowerRetirementAge",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Weak_SordishRadioTVCouncil",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Weak_SordishRadioTVCouncil_Controlled",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Reform_PresiPower_Weak_SordishRadioTVCouncil_Independent",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Economy",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Economy",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.TradeAmount",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.EconomicReliance",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.EconomicFocus_People_Business",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LivingStandard_Decrease_Increase",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.SuperpowerTradeWarHappened",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.BlackTuesdayHappened",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_MarketsCrash",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_GlobalTradeWar",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Regional investment",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Policy_Economy_RegionalInvestment_Lorren",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_RegionalInvestment_Bergia",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_RegionalInvestment_Agnland",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_RegionalInvestment_Gruni",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Economy_Bergia",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Bergia_MajorAgriculturalZone",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Bergia_EconomicStabilisation",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Bergia_EconomicDownturn",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Economy_Lorren",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Lorren_ProductionAndTradeCenter",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Lorren_EconomicStabilisation",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Lorren_RustBelt",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Economy_Agnland",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Agnland_MajorFishExport",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Agnland_EconomicStabilisation",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Agnland_LackInvestment",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Economy_Gruni",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Gruni_LightTowerRegion",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Gruni_LaggingBehind",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Gruni_MaintainingGrowth",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Situations",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Situation_Economy_HighEmployment",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_UnemploymentCrisis",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_IncreasedTrade",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_DecreasedTrade",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_TaxEfficientEconomy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_TaxAvoidance",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_TaxEvasion",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_WeakTransportation",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_ImprovedTransportation",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Tourism_Declining",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Tourism_Average",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_Tourism_Booming",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Nationalisation and privatisation",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.HeartOfSordland_Nationalization",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.BergiaSteel_Nationalization",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.SordishStateCorporation_Privatization",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.NedamMiningGroup_Privatization",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Economic indicators",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Economy_Indicator",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Economy_DangerThreshold",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn09_EnT_LowUnemployment",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn09_EnT_BalancedBudget",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn09_EnT_ConservativeBudget",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn09_EnT_BigSpenderBudget",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn09_EnT_SordishDepression",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn09_EnT_SordishRecovery",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn09_EnT_GDPAverageDecrease",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn09_EnT_GDPAverageIncrease",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Late-game economic measures",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.EconomyAction_InternationalLoan",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.EconomyAction_PrintMoney",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.EconomyAction_UseEmergencyFunds",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.EconomyAction_PayBackStudentDebt",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Mega projects & Expansions",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Policy_Economy_HighwayProject",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn01_InT_Investment_Highway",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_RailwayProject",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn01_InT_Investment_Railway",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Enable_SSCRailwayIssue",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Enable_TaurusRailwayIssue",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Enable_SSCHighwayIssue",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Enable_TaurusHighwayIssue",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_IndustrialExpansion_Agricultural",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_IndustrialExpansion_Automotive",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_IndustrialExpansion_Electronics",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_IndustrialExpansion_Military",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_IndustrialZone",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_AirportProject",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_AgriculturalZone",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Economy_PortProject",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Decision_Turn06_Megaproject_Benfi",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Decision_Turn06_Megaproject_Conriat",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Decision_Turn06_Megaproject_Morna",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Decision_Turn06_Megaproject_Sarna",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Healthcare & Education",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Pandemic_Severity",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Economy_PandemicFallout",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Welfare_DecreasedEducationFunding",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Welfare_DecreasedHealthFunding",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Welfare_IncreasedEducationFunding",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Welfare_IncreasedHealthFunding",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Welfare_EducationPrivatization",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Welfare_HealthPrivatization",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Welfare_EducationReform",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Welfare_HealthReform",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Welfare_TraditionalEducation",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Law_EducationUnification",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Diplomacy",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Gasom_Booming",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Diplomacy_Energy_PriceBalanced",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Diplomacy_Energy_ForeignInfluence",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Diplomacy_Energy_ForeignManipulation",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Diplomacy_Energy_Independence",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Agnolia_TradeDeal",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Wehlen_TradeDeal",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Valgsland_TradeDeal",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Lespia_TradeDeal",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.TradeDeal_Negotiation_Valgsland",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.TradeDeal_Negotiation_Lespia",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.AgnoliaTradeDeal_Negotiation",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.WehlenTradeDeal_Negotiation",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Wehlen_JointOperation",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Wehlen_DefendBorder",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Policy_Diplomacy_OMECMember",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Diplomacy_InfluentialOMECMember",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn09_A_TelevisionInterview_International_Empathy_Gained",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn10_FPnT_ANEmpathyGained",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn10_FPnT_PissedOffAN",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Law & Order",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Situation_Law_CourtBacklog",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Law_EfficientJusticeSystem",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Law_LimitedWomenRights",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Law_AverageWomenRights",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Law_ExcellentWomenRights",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Order_Corruption",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Order_CorruptionTackled",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Order_OrganisedCrime",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Order_OrganisedCrimeContained",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Military",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.Situation_Military_ModernisedAirForce",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Military_ModernisedArmy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Military_ModernisedNavy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Military_ExpandedAirForce",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Military_ExpandedArmy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Situation_Military_ExpandedNavy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn06_SnO_Expansion_Army",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn06_SnO_Expansion_Navy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn06_SnO_Expansion_Airforce",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn06_SnO_Modernisation_Army",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn06_SnO_Modernisation_Navy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn06_SnO_Modernisation_Airforce",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.SordlandArmySize",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn10_SnO_Soll_JoinMeeting",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn10_SnO_Deivid_JoinMeeting",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Enable_CoupNight",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Ending_Coup",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Ending_ImpeachmentTrial",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn09_MilitaryParade_AssassinationAttempt",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Exile_CoupHappensAfterYouLeave",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Endings - Rumburg War",
+    "subtext": "These lines influence the isolation of Rumburg",
+    "variables": [
+      {
+        "key": "BaseGameIsolated.Turn10_FPnT_MentionedKA74",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn10_FPnT_MentionedNukes",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn09_A_TelevisionInterview_InternationalFavor",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn10_FPnT_RumburgIsolated",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn10_SnO_Phase1_Success",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Turn10_SnO_Phase2_Success",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.RumburgWar_Performance",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.Report_Turn10_Vesord_RumburgNavyInferior",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.Report_Turn10_Vesord_RumburgNavySuperior",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "GameCondition.Turn11_SnO_RumburgWarLost",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "GameCondition.Turn11_SnO_RumburgWarWin",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Other Endings",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "GameCondition.Turn11_SnO_WorldWar",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "GameCondition.Turn11_SnO_CoupTrial",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Ending_RumburgWarLost",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Ending_RumburgWarWin",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Ending_ElectionSpeech",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Ending_WorldWar",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Ending_Exile",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Ending_Retirement",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Achievements",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "BaseGame.AMorgnaWesCore",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.LateGameCrisis",
+        "subtext": "set to four to get achievement",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn04_Personal_ChessPickBlack",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn04_Personal_ChessScore",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Lucian_GaladeWonMatch",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Lucian_GaladeLostMatch",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGame.Relations_Lucian_GaladeDrawMatch",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.FCAnricaTeamSpeech_Stress",
+        "subtext": "",
+        "type": "value",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.FCAnrica_Wins",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn07_A_SuccessfulRitual1",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn07_A_SuccessfulRitual2",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn07_A_SuccessfulRitual3",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn07_A_SuccessfulRitual4",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameIsolated.Turn07_A_SuccessfulRitual5",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  },
+  {
+    "name": "Collection Items",
+    "subtext": "Needs direct save file edits - set it to true and then find the next line with the same name and add the date you \"acquired\" it; the date should be in this template \"dd/mm/yyyy tt:tt PM or AM\" just like this \"04/8/2024 09:01 PM\"",
+    "variables": [
+      {
+        "key": "BaseGameSupport.CollectionItem_AnricaTrophy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_ArmadineRadio",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_AschrafCandle",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_CarKey",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_CeremonialScissors",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_CigarBox",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_Dagger",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_GoatStatue",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_Gun",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_Headphones",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_KesaroLighter",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_PhotoFrameTorn",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_Pocketwatch",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_PoemBook",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_UnderhallTrophy",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_USPBrooch",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_WhiskeyBottle",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      },
+      {
+        "key": "BaseGameSupport.CollectionItem_WineBottle",
+        "subtext": "",
+        "type": "boolean",
+        "availableInReferenceSave": true
+      }
+    ]
+  }
+]

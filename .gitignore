@@ -48,5 +48,9 @@ packages/
 .DS_Store
 
 # Ignore local reference material and save files
-Guide.txt
-FinalSave_11-12-2025_22-14-25.json
+[Gg]uide*
+Active_*.json*
+FinalSave_*.json*
+ManualSave_*.json*
+Autosave_*.json*
+TurnSave_*.json*

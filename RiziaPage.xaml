@@ -206,6 +206,136 @@
                 </VerticalStackLayout>
             </Border>
 
+            <Border Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto" ColumnSpacing="10">
+                        <Label Grid.Row="0" Grid.Column="0" Text="Exhaustive List" FontAttributes="Bold" FontSize="18" VerticalOptions="Center" />
+                        <Button Grid.Row="0" Grid.Column="1" Text="Expand / Collapse" Command="{Binding ToggleExhaustiveListCommand}" />
+                        <Label Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" Text="Self-Edit, Unlabelled variables" FontSize="10" TextColor="Blue" />
+                    </Grid>
+                    <VerticalStackLayout IsVisible="{Binding IsExhaustiveExpanded}" Spacing="10">
+                        <SearchBar Placeholder="Search variable names..." Text="{Binding ExhaustiveSearchText}" />
+                        <Label Text="{Binding ExhaustiveSaveStatus}" FontSize="12" TextColor="DarkGoldenrod" />
+                        <VerticalStackLayout BindableLayout.ItemsSource="{Binding ExhaustiveGroups}" Spacing="12">
+                            <BindableLayout.ItemTemplate>
+                                <DataTemplate x:DataType="local:ExhaustiveListGroup">
+                                    <VerticalStackLayout IsVisible="{Binding IsVisible}" Spacing="5">
+                                        <Label Text="{Binding Name}" FontAttributes="Bold" FontSize="16" />
+                                        <Label Text="{Binding Subtext}" FontSize="10" TextColor="Gray" IsVisible="{Binding HasSubtext}" />
+                                        <VerticalStackLayout BindableLayout.ItemsSource="{Binding VisibleVariables}" Margin="16,0,0,0" Spacing="5">
+                                            <BindableLayout.ItemTemplate>
+                                                <DataTemplate x:DataType="local:ExhaustiveListVariable">
+                                                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10" Padding="0,2">
+                                                        <VerticalStackLayout Grid.Column="0" VerticalOptions="Center" Spacing="1">
+                                                            <Label Text="{Binding Key}" FontSize="12" />
+                                                            <Label Text="{Binding Subtext}" FontSize="10" TextColor="Gray" IsVisible="{Binding HasSubtext}" />
+                                                            <Label Text="{Binding AvailabilityText}" FontSize="10" TextColor="DarkGoldenrod" IsVisible="{Binding IsUnavailable}" />
+                                                        </VerticalStackLayout>
+                                                        <Entry Grid.Column="1" WidthRequest="120" Keyboard="Numeric" Text="{Binding ValueText, Mode=TwoWay}" IsEnabled="{Binding IsAvailable}" TextColor="{Binding IsValid, Converter={StaticResource InverseBoolConverter}}">
+                                                            <Entry.Triggers>
+                                                                <DataTrigger TargetType="Entry" Binding="{Binding IsBoolean}" Value="True">
+                                                                    <Setter Property="IsVisible" Value="False" />
+                                                                </DataTrigger>
+                                                            </Entry.Triggers>
+                                                        </Entry>
+                                                        <Switch Grid.Column="1" IsToggled="{Binding BooleanValue, Mode=TwoWay}" IsVisible="{Binding IsBoolean}" IsEnabled="{Binding IsAvailable}" />
+                                                    </Grid>
+                                                </DataTemplate>
+                                            </BindableLayout.ItemTemplate>
+                                        </VerticalStackLayout>
+                                    </VerticalStackLayout>
+                                </DataTemplate>
+                            </BindableLayout.ItemTemplate>
+                        </VerticalStackLayout>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Button Text="War Support Mini Guide" FontAttributes="Bold" FontSize="18" HorizontalOptions="Fill"
+                            Command="{Binding ToggleWarSupportMiniGuideCommand}" />
+                    <VerticalStackLayout IsVisible="{Binding IsWarSupportMiniGuideExpanded}" Spacing="12">
+                        <Border Padding="12" Stroke="DarkGoldenrod" StrokeThickness="1">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="Choices for this variable" FontAttributes="Bold" FontSize="15" TextColor="DarkGoldenrod" />
+                                <Label Text="RiziaDLC.Turn06_WarSpeech_Impact" FontFamily="OpenSansSemibold" />
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border Padding="12" Stroke="#D8D1C1">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="Pre-speech" FontAttributes="Bold" FontSize="15" TextColor="DarkGoldenrod" />
+                                <Label Text="• You are all family, I want you by my side.&#10;• My fellow Rizians.&#10;• Today, we stand united, not in celebration, but in solemn duty." LineBreakMode="WordWrap" />
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border Padding="12" Stroke="#D8D1C1">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="Talk about the arbitration If you lose" FontAttributes="Bold" FontSize="15" TextColor="DarkGoldenrod" />
+                                <Label Text="• Despite the AN ruling in favor of Pales, we stand here today, resolute in defending our nation against their encroachment.&#10;• In a surprising twist of fate, Valgsland has shown greater integrity then many who claimed to share our values.&#10;• Our expectation was for Derdia to empathize with our plight, yet their stance left us disillusioned.&#10;• Arbitration has spoken, yet true verdicts are written not in chambers of debate, but in the hearts of a people united for their cause." LineBreakMode="WordWrap" />
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border Padding="12" Stroke="#D8D1C1">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="Talk about the arbitration if you win" FontAttributes="Bold" FontSize="15" TextColor="DarkGoldenrod" />
+                                <Label Text="• The Alliance of Nations ruled in our favor. Yet accepting their resolution would mean accepting defeat.&#10;• In a surprising twist of fate, Valgsland has shown greater integrity than many who claimed to share our values.&#10;• Derdia stood with us as a powerful regional friend also facing international pressure for its way of life.&#10;• The AN has spoken. Yet true verdicts are written not in chambers of debate, but in the hearts of a people united for their cause." LineBreakMode="WordWrap" />
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border Padding="12" Stroke="#D8D1C1">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="Talk about the naval incident" FontAttributes="Bold" FontSize="15" TextColor="DarkGoldenrod" />
+                                <Label Text="• Our stance at Aureus, backed by the Royal Navy, was a clear declaration of Rizia's resolve to protect its maritime rights.&#10;• Our focus remained steadfast on the Valero, a duty to our own above all, in a decisive moment of kinship and loyalty.&#10;• I solemnly vow to avenge these vile actions. We will counter every blow, return every volley and strike fear into the heart of the Palesians." LineBreakMode="WordWrap" />
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border Padding="12" Stroke="#D8D1C1">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="Highlight other subjects" FontAttributes="Bold" FontSize="15" TextColor="DarkGoldenrod" />
+                                <Label Text="• The shadow of Lespia and the Arcasian Treaty Organization looms large over Pales. We wage this war to counter their encroaching influence.&#10;• The international community and the AN are against us. The world order they are creating is a farce!&#10;• I have always seen through the self-styled 'Duke' Axel Reinhart and his sham of a Grand Duchy. It is time for the facade to come crashing down.&#10;• From Moridia's Gulf to Sudis, then across to the Antacean Sea, our lands will stand unshackled, our people resolutely free." LineBreakMode="WordWrap" />
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border Padding="12" Stroke="#D8D1C1">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="Convictions" FontAttributes="Bold" FontSize="15" TextColor="DarkGoldenrod" />
+                                <Label Text="• They tried to attack me in Zille but failed. Now, a new threat rises from the south. We will fight our enemies on every front, and we will win.&#10;• Visions have come to me, foretelling conflict; a divine sign that our path is righteous." LineBreakMode="WordWrap" />
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border Padding="12" Stroke="#D8D1C1">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="Address the people" FontAttributes="Bold" FontSize="15" TextColor="DarkGoldenrod" />
+                                <Label Text="• I call upon the youth of Rizia, to take up the mantle of defense, to write your own chapter in our storied history.&#10;• Your enlistment, your support, your sacrifices are the building blocks of a free, victorious, and prosperous Rizia.&#10;• From the fields to the factories, your contributions fortify the very foundations upon which our kingdom stands.&#10;• This land of ours, with its rolling hills and ancient cities, calls for its children to protect its legacy. For Rizia, for our future!" LineBreakMode="WordWrap" />
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border Padding="12" Stroke="#D8D1C1">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="Address the houses" FontAttributes="Bold" FontSize="15" TextColor="DarkGoldenrod" />
+                                <Label Text="• We are supported by the esteemed Azaros of Cardesse-Montaklar, whose military prowess and strategic acumen inspires not only their home province but the whole kingdom.&#10;• House Sazon of Brenas will be key allies in this fight, harnessing the knowledge and youthful energy of their province to outwit and outmaneuver the enemy.&#10;• Of course, I will be leading Rizia into battle with the entire Toras royal family by my side.&#10;• Noble houses of Rizia, your unity and allegiance in this crucial hour fortify the soul of our nation." LineBreakMode="WordWrap" />
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border Padding="12" Stroke="#D8D1C1">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="Address the armed forces" FontAttributes="Bold" FontSize="15" TextColor="DarkGoldenrod" />
+                                <Label Text="• Dear Rizian soldiers, pilots, and sailors, today you embark on a great, great conquest. A conquest that will end with the greatest triumph Rizia has ever seen.&#10;• Your valor and sacrifice are the bedrock upon which the future of our nation rests. We owe you an immeasurable debt of gratitude.&#10;• To our esteemed paratroopers, your bravery and swiftness are the wings upon which our hopes soar.&#10;• I ask our Lord God to watch over you in battle. May His mercy be your shield; His wrath your sword." LineBreakMode="WordWrap" />
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border Padding="12" Stroke="#D8D1C1">
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="Conclusion" FontAttributes="Bold" FontSize="15" TextColor="DarkGoldenrod" />
+                                <Label Text="• In the heart of every Rizian, there lies a deep-seated desire to see our nation whole, undivided by foreign claims or unjust rulings.&#10;• This reunification is not merely a quest for land, but a reclamation of our history, our culture, deeply intertwined with these territories.&#10;• Our independence is non-negotiable. We will not be swayed by international pressures or alliances that threaten our sovereignty.&#10;• The time for diplomacy has passed; Rizia must now assert its might and valor in the face of Palesian aggression.&#10;• The blood of Rizia flows in our veins, fueling a fury born of righteousness and honor.&#10;• United we stand — a family, a kingdom, one indomitable force for the future of Rizia!" LineBreakMode="WordWrap" />
+                            </VerticalStackLayout>
+                        </Border>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
         </VerticalStackLayout>
     </ScrollView>
 

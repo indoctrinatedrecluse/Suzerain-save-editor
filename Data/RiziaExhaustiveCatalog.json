@@ -1,0 +1,2507 @@
+[
+  {
+    "name": "Authority, Budget, Energy",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Resources_Budget",
+        "subtext": "capped at 25",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Authority",
+        "subtext": "capped at 15",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Energy",
+        "subtext": "capped at 15",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Modifiers, per turn or otherwise",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Resources_EnergyModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_BudgetModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_AuthorityModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Core Auto Balance values, try not to touch",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Energy_Modifier_Retrograde",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_Retrograde",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_IncomeTax",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_IncreaseIncomeTax",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_MITZRevenues",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_NonWruhecistReligiousTax",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_RizianGoldIndustry",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_GasomProfit",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_BusinessInflux",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_EconomicInstability",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_AdministrativeCosts",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_Reparations",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_WarProfitsTax",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_InheritanceTax",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_QalusGoldMine",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_LaborHandsLegalized",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_GRACETradeSurplus",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_WarExpenditures",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_BusinessTaxCredits",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_WehlenPipelineConstruction",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_PalesPipelineConstruction",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_MorellaPipelineConstruction",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_DerdiaPipelineConstruction",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_DerdiaTrade",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_MorellaTrade",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_PalesTrade",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_WehlenTrade",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_SordlandTrade",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_RumburgTrade",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_HigherWelfareExpenditures",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_PublicTransportSubsidies",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_DrugTax",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_EqualPay",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_LesPowerImports",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_ANSanctions",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_IntermerkopumCosts",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_WorkRegulationCost",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_LespiaSanctions",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_AdministrativeBalanceSheet",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_Pales_Reparation",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_EnergyStorageCost",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_EastTradeReduced",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_WestTradeReduced",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_MilitaryExpenditures",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_FreeMedicine",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_FreePublicTransportation",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_KingsCars",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_UniversalBasicIncome",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_ReligiousRevenues",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_Pales_Reconstruction",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_InternalSecurityCosts",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_ForeignGoodsReliance",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Budget_Modifier_TourismIncome",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_BaseMonarchRomus",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_GoldenGuard",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_IntelligenceServices",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_WruhecsGuardians",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_SuOmina",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_LargeProvincialProtest",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_MultiProvincialProtest",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_NationWideProtest",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_SmallProvincialProtest",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_Intermerkopum",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_TerritorialReclaimation",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_WruhecistDisapproval",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_LosingMyTradition",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_MalenyevistRevolutionaries",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_PowerProjection",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_SuOminaSupports",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_CentralizedSecurity",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_HighPopularity",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_LowPopularity",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_RPPHouse",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_RNCHouse",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_DastnuristDisapproval",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_WruhecistApproval",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_DastnuristApproval",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_OrganizedCrime",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_SectarianViolence",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_ExpandedAdministration",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_PalantorPMC",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_TorasLevies",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_GolcondistDisapproval",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_ProvincialPolice",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_RumburgianBond",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_SuOminaDestabilizes",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Authority_Modifier_TerritorialIntegrityLost",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_BaseEnergy",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_EsqirisGasField",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_EsqirisGasFieldExpansion",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_AureusGasField",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_ZpanaHydroelectricDam",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_HavasCoalMine",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_GasomImports",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_GasHeatingSubsidiesForCitizens",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_NelvisarOilField",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_RumburgEnergyExport",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_WehlenGasExport",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_WehlenOilImport",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_EnergySubsidiesForIndustries",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_IntermerkopumEnergyExports",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_PublicTransportInfraExpansion",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_LesPowerImports",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_GenerationCurtailment",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_FreeElectricity",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_ANSanctions",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_GRACEEnergyContribution",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_SoldROGStake",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_FreePublicTransportation",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_FuelSubsidies",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_MaveNortusOilfield",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_HeightenedConsumption",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_AirforceRefuelCosts",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_NavyRefuelCosts",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_ArmyRefuelCosts",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_LocalRenewables",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_IndustrialProduction",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_DerdiaEnergyExport",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Energy_Modifier_MorellaGasExport",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Resource bounds",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Rizia_HUDStat_Authority_Min",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Rizia_HUDStat_Authority_Max",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Rizia_HUDStat_Budget_Min",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Rizia_HUDStat_Budget_Max",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Rizia_HUDStat_Energy_Min",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Rizia_HUDStat_Energy_Max",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Opinions House, Religion, and Relationships",
+    "subtext": "try to cap at 20",
+    "variables": [
+      {
+        "key": "RiziaDLC.Country_HouseToras",
+        "subtext": "Limit could be around the 10s, up to 17 I found it working",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_HouseSazon",
+        "subtext": "Limit could be around the 10s, up to 17 I found it working",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_HouseAzaro",
+        "subtext": "Limit could be around the 10s, up to 17 I found it working",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_GolcondistOpinion",
+        "subtext": "The religious opinion limit is around the 20s, found it working up to 40",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_WruhecistOpinion",
+        "subtext": "The religious opinion limit is around the 20s, found it working up to 40",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_DastnuristOpinion",
+        "subtext": "The religious opinion limit is around the 20s, found it working up to 40",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_PublicOpinion",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_Pales_PublicWarSupport",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Reform_Movement_Strength",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Reform_Movement_Radicalism",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Relations_Hugo",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Relations_Sal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Relations_Estela",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Relations_Vina",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Relations_Pabel",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Relations_Lucita_Romance",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Relations_Titus",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_HouseSazon_Friendly",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Country_HouseSazon_Neutral",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Country_HouseSazon_Enemy",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Country_HouseAzaro_Enemy",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Country_HouseAzaro_Neutral",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Country_HouseAzaro_Friendly",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Country_HouseToras_Friendly",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Country_HouseToras_Neutral",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Country_HouseToras_Enemy",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Economy",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Country_EconomicGrowth",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_LivingStandards",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_ProductionCapacity",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_LateUnrest",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_HumanRights",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_Tourism",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_DrugTrade",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_Military_PowerProjection",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_WarRefugees",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_QuelledProtests",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Public sentiment",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Iza_AntiMonarchism",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Vendonesam_SupportLevel",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Zille_ViolentResistancePower",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Zille_ReferendumPower",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Turn08_ZilleNegotiations_TreatyPromisesBroken",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Diplomacy",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Arbitration_TotalSupport",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Diplomacy_Sordland_NegotiatingPower",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Diplomacy_Wehlen_NegotiatingPower",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Diplomacy_Derdia_NegotiatingPower",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Diplomacy_Pales_NegotiatingPower",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Diplomacy_Rumburg_NegotiatingPower",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Diplomacy_Valgsland_NegotiatingPower",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Diplomacy_Lespia_NegotiatingPower",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Diplomacy_Morella_NegotiatingPower",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Turn08_ZilleNegotiations_ReturnPoints",
+        "subtext": "set to 4 and get the best deal from Wehlen, any more and it will not work",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Country_GlobalPerception",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.PowerProjection_from_Decisions",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.TourismCampaign_Value",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_ReligiousRevenues",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Diplomacy_Wehlen_OilSurplus",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Diplomacy_Wehlen_TradeDifferential",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Hugo_CounselIgnored",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Titus_Suspicion",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Reform_Suspicion",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Personal Values",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.PersonalValue_Tyrant",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.PersonalValue_Drinking",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.PersonalValue_Religious",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.PersonalValue_FunnyKing",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.PersonalValue_Malenyevist",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.PersonalValue_Pacifist",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.PersonalValue_BrokeTradition",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.LeaningValue_Democratic",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.LeaningValue_ProBusiness",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.LeaningValue_Nationalist",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Lucita",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Lucita_Married",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Lucita_Pregnant",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Vina's marriage",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Vina_MarriageDecision_Manus",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Vina_MarriageDecision_Rico",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Vina_MarriageDecision_Axel",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Vina_ForcedIntoMarriage",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Succession laws",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Policy_Law_Succession_MalePrefPrimogeniture",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Policy_Law_Succession_FemalePrefMatrilineal",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Policy_Law_Succession_AbsolutePrimogeniture",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Promised_Succession_Vina_HeirApparent",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Promised_Succession_Son_RespectTradition",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Ending - Successors",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Ending_Monarch_Vina",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Ending_Monarch_Hugo",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Ending_Monarch_Rico",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Ending_Monarch_Hubertus",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Ending_Monarch_Lucita",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Grand Vizier",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Council_GrandVizier_Hugo",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_GrandVizier_Sal",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_GrandVizier_Angelica",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_GrandVizier_Axel",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_GrandVizier_Empty",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Treasury",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Council_Treasury_Elena",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_Treasury_Rusty",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_Treasury_Daria",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_Treasury_Empty",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Security",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Council_Security_Lucita",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_Security_Taddeus",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_Security_Titus",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_Security_Rico",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_Security_Empty",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Foreign affairs",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Council_Foreign_Laurento",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_Foreign_Vina",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_Foreign_Empty",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Wiseman",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Council_Wiseman_Sal",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Council_Wiseman_Empty",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Constitutional reform",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Reform_Path",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Path_Cancelled",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Diplomatic",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Silent",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Aggressive",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Path_SilentReform",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Path_Stratocracy",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_DeclareIntention_Public",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_DeclareIntention_WeakStatement",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Involve_Vina",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Legislative structure",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Reform_Regions_Centralized",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Legislative_HouseOfLords",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Legislative_RegionalSenate",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_UpperHouse_Advisory",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_UpperHouse_Equal",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_UpperHouse_Limited",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Powers of the monarch",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Reform_Monarch_Symbolic",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Monarch_Veto",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Judicial reform",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Reform_Judiciary_Immunity",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Judiciary_LifeTenure",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Judiciary_JudicialReview",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Judiciary_NoConstitutionalCourt",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Government appointments",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Reform_PrimeMinister_Daria",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_PrimeMinister_Manus",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_PrimeMinister_Adarfo",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Rico_InteriorMinister",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Promise_MilitaryUntouched",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Reform outcomes",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Reform_Diplomatic_Success",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Diplomatic_RejectedandCancelled",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Success",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Reform_Sal_Rejected",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Ending_Reform_Coup_Azaro",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Ending_Reform_Coup_Toras",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Rizia elections",
+    "subtext": "if you want the RPP to win just replace RNC with RPP",
+    "variables": [
+      {
+        "key": "RiziaDLC.HouseElections_RNCWinsSeats",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.HODElection_RustyInfluence_RNC",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.HouseElections_RPPWinsSeats",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.HouseElections_StatusQuo",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.HODElection_RustyInfluence_RPP",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.RD_RPPDecreesPassed",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.RD_RNCDecreesPassed",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Volatile Economy",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Situation_Economy_EsqirisGasField_HighExtractionVolume",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_EsqirisGasField_AverageExtractionVolume",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_MITZ_HighResourceOutput",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_MITZ_MediumResourceOutput",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_MITZ_LowResourceOutput",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_LocalCoalExtraction_High",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_LocalCoalExtraction_Average",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_LocalGoldExtraction_High",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_LocalGoldExtraction_Average",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_Rigid",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_Mixed",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_NelvisarOilField_LowExtractionVolume",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_NelvisarOilField_Depleted",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_NewBusiness_MassiveRise",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_NewBusiness_Reduction",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_NewBusiness_Collapse",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_ProductionCapacity_High",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_ProductionCapacity_Average",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_ProductionCapacity_Low",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_GlobalEnergyPrice_High",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_GlobalEnergyPrice_Average",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_GlobalEnergyPrice_Low",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_ProvincialTaxes_FullyPaid",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_ProvincialTaxes_MostlyPaid",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_ProvincialTaxes_Avoided",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_SelfSufficiency_Partial",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_SelfSufficiency_Dependent",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Economy_SelfSufficiency_Mostly",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Law & Order",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Policy_Order_GoldenGuard_Expanded",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Policy_Order_RizianForeignIntelligence_Expanded",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Law_HumanRights_Weak",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Law_HumanRights_Some",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Law_HumanRights_Strong",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Order_BorderSecurity_Weak",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Order_BorderSecurity_Adequate",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Order_BorderSecurity_Strong",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Order_ForeignIntelligence_Ineffective",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Order_ForeignIntelligence_Adequate",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Order_ForeignIntelligence_Effective",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Diplomacy",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Situation_Diplomacy_PowerProjection_Overwhelming",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Diplomacy_PowerProjection_Strong",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Diplomacy_PowerProjection_Average",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Diplomacy_PowerProjection_Weak",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Diplomacy_TradeVolume_Low",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Diplomacy_TradeVolume_Average",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Diplomacy_TradeVolume_Increased",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Welfare",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Situation_Welfare_IllegalSubstanceAbuse_High",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_IllegalSubstanceAbuse_Average",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_IllegalSubstanceAbuse_Low",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_WorkersRights_Horrible",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_WorkersRights_Bad",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_WorkersRights_Acceptable",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_WorkersRights_Good",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_LivingStandards_Horrible",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_LivingStandards_Bad",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_LivingStandards_Acceptable",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_LivingStandards_Average",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_LivingStandards_Great",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_State_Average",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_State_Good",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Welfare_State_Strong",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Military Resources",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Resources_Military_Manpower",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_Equipment",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_Trucks",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_Tanks",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_Ships",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_Submarines",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_BomberPlanes",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_FighterPlanes",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_EquipmentModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_ManpowerModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_ShipsModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_TanksModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_TrucksModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_SubmarinesModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_AirStrikeRefillPerFragment",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_AirSupportRefillPerFragment",
+        "subtext": "set it to 250 for optimal",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_NavalBombardmentCapability",
+        "subtext": "set it to 250 for optimal",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_AirStrikeCooldown",
+        "subtext": "set to 0 or -1 to eliminate cooldown",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_AirSupportCooldown",
+        "subtext": "set to 0 or -1 to eliminate cooldown",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_ActionPoints",
+        "subtext": "keep it under something like 50 otherwise it will block your other actions",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Ship_Modifier_Dockyards",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Submarines_Modifier_Dockyards",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Equipment_Modifier_WehlenArmsExports",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Manpower_Modifier_GolcondistSignups",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Manpower_Modifier_SuOminaSignups",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Manpower_Modifier_GRACEVolunteers",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Ship_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Submarine_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Flagship_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Marine_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Paratrooper_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Mercenary_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Azaro_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Sazon_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Toras_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_GoldenGuard_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Mountaineer_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Militia_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Tank_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Infantry_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Support_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Fighter_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Bomber_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_GrandTotal_Total",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_GrandTotal_Dead",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_GrandTotal_Deployed",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_GrandTotal_InTraining",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_GrandTotal_OnMission",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_NumberOfMarinesInShip",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Infantry_Dead",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Infantry_Deployed",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Infantry_InTraining",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Army_Unit_Infantry_OnMission",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Military Situations & Modifiers",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Equipment_Modifier_Factory",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Tank_Modifier_Factory",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.SupportVehicle_Modifier_Factory",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Manpower_Modifier_Recruitment",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.FighterPlane_Modifier_Factory",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.BomberPlane_Modifier_Factory",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Situation_Military_EquipmentReliance_HeavyForeign",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Military_EquipmentReliance_SomeForeign",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Military_EquipmentReliance_StrongLocal",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Military_OfficerCorps_Bad",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Military_OfficerCorps_Adequate",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Military_OfficerCorps_WellTrained",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Military_ShortMediumMissiles_Lacking",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_DerdianMissiles",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Military_MorellanAirPlanes",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Situation_Military_ModernBombers_Lacking",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "War Decisions",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.War_Pales_ANSupport",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_Pales_LespianSupport",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_Pales_Strength",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_Pales_Resistance",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_Pales_RizianWarSupport",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_EnemyResistanceChance",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Resources_Military_EnemyAirStrikeCount",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_CapturedCityCount",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_Airfields_Captured",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_Operation1_TotalEnemy_Dead",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_Operation2_TotalEnemy_Dead",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_Operation1_TotalPlayer_Dead",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_Operation2_TotalPlayer_Dead",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.War_Pales_Operation1_Won",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.War_Pales_Won",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.War_Pales_Loss",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.War_Pales_Loss_SueForPeace",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Achievements",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Said_GlovuriusAxaRizia",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Said_Halaita",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.ImportArmsCount",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.ExportArmsCount",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "RiziaDLC.Shown_MiddleFinger_ToQueen",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Collection Items",
+    "subtext": "set it to true and then find the next line with the same name and add the date you \"acquired\" it; the date should be in this template \"dd/mm/yyyy tt:tt PM or AM\" just like this \"04/10/2024 09:01 PM\"",
+    "variables": [
+      {
+        "key": "RiziaDLCSupport.CollectionItem_BullFigurine",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_ChessPiece",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_DogToy",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_FabergeEgg",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_GasCorpPlaque",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_IntermerkopumPlaque",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_IzaKey",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_KorontiResortPostcard",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_MandragoraExtract",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_MechanicalBird",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_MiniYacht",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_PoemScroll",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_WeddingRing",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_WehzekDoorstop",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLCSupport.CollectionItem_WruhecistMedallion",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Titles",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "RiziaDLC.Title_Great",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Liberator",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Conqueror",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Faithful",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_ScourgeOfNur",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Reformer",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Peaceful",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Generous",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Frailer",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Tyrant",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Armslord",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Lawgiver",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Rebellious",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Funny",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_Sober",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "RiziaDLC.Title_First",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  }
+]

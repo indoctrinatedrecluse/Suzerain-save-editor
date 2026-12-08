@@ -1,13 +1,34 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using System;
+using System.Collections.ObjectModel;
+using CommunityToolkit.Mvvm.Input;
 
 namespace SuzerainSaveEditor
 {
     public partial class RiziaViewModel : BaseViewModel
     {
-        public RiziaViewModel(SaveGameState saveGameState) : base(saveGameState)
+        public RiziaViewModel(SaveGameState saveGameState, SaveDirectoryService saveDirectoryService) : base(saveGameState, saveDirectoryService)
         {
+            ExhaustiveGroups = new ObservableCollection<ExhaustiveListGroup>(ExhaustiveListCatalog.Load("SuzerainSaveEditor.Data.RiziaExhaustiveCatalog.json").Select(group =>
+                new ExhaustiveListGroup(group.Name, group.Subtext,
+                    group.Variables.Select(variable => new ExhaustiveListVariable(variable.Key, variable.Subtext, variable.Type, OnExhaustiveValueChanged)))));
+            LoadCurrentDocument();
         }
+
+        public ObservableCollection<ExhaustiveListGroup> ExhaustiveGroups { get; }
+
+        [ObservableProperty] private string _exhaustiveSearchText = string.Empty;
+        [ObservableProperty] private bool _isExhaustiveExpanded;
+        [ObservableProperty] private string _exhaustiveSaveStatus = "Load a save file to edit available variables.";
+        [ObservableProperty] private bool _isWarSupportMiniGuideExpanded;
+
+        partial void OnExhaustiveSearchTextChanged(string value) => ApplyExhaustiveFilter();
+
+        [RelayCommand]
+        private void ToggleExhaustiveList() => IsExhaustiveExpanded = !IsExhaustiveExpanded;
+
+        [RelayCommand]
+        private void ToggleWarSupportMiniGuide() => IsWarSupportMiniGuideExpanded = !IsWarSupportMiniGuideExpanded;
 
         // Economy
         [ObservableProperty] private int? _resourcesBudget;
@@ -64,6 +85,7 @@ namespace SuzerainSaveEditor
 
         protected override void LoadDataToProperties()
         {
+            LoadExhaustiveValues();
             ResourcesBudget = GetIntValue("RiziaDLC.Resources_Budget");
             ResourcesAuthority = GetIntValue("RiziaDLC.Resources_Authority");
             ResourcesEnergy = GetIntValue("RiziaDLC.Resources_Energy");
@@ -112,6 +134,51 @@ namespace SuzerainSaveEditor
             RelationsPabel = GetIntValue("RiziaDLC.Relations_Pabel");
             RelationsHugo = GetIntValue("RiziaDLC.Relations_Hugo");
             RelationsLucitaRomance = GetIntValue("RiziaDLC.Relations_Lucita_Romance");
+        }
+
+        private void LoadExhaustiveValues()
+        {
+            var availableCount = 0;
+            foreach (var variable in ExhaustiveGroups.SelectMany(group => group.AllVariables))
+            {
+                object? value = null;
+                if (_saveData != null && _saveData.TryGetValue(variable.Key, out var found)) value = found;
+                variable.Load(value);
+                if (variable.IsAvailable) availableCount++;
+            }
+
+            ExhaustiveSaveStatus = _saveData == null
+                ? "Load a save file to edit available variables."
+                : availableCount == 0
+                    ? "This save does not contain the listed Rizia variables."
+                    : $"{availableCount} listed variables are available in this save.";
+        }
+
+        private void ApplyExhaustiveFilter()
+        {
+            foreach (var group in ExhaustiveGroups) group.ApplyFilter(ExhaustiveSearchText);
+        }
+
+        private void OnExhaustiveValueChanged(ExhaustiveListVariable variable, object value)
+        {
+            if (_saveData == null || !_saveData.ContainsKey(variable.Key)) return;
+            if (value is bool boolean)
+            {
+                _saveData[variable.Key] = boolean;
+                variable.SetValid(true);
+            }
+            else if (_saveGameService.TryParsePrimitiveValue((string)value, out var parsed))
+            {
+                _saveData[variable.Key] = parsed;
+                variable.SetValid(true);
+            }
+            else
+            {
+                variable.SetValid(false);
+                return;
+            }
+
+            _saveGameState.NotifyDataChanged();
         }
 
         private int? GetIntValue(string key)

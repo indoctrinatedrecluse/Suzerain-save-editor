@@ -14,6 +14,7 @@ namespace SuzerainSaveEditor
     {
         protected readonly SaveGameService _saveGameService;
         protected readonly SaveGameState _saveGameState;
+        protected readonly SaveDirectoryService _saveDirectoryService;
         protected string? _loadedFilePath;
         protected string? _originalContent;
         protected Dictionary<string, object>? _saveData;
@@ -22,12 +23,21 @@ namespace SuzerainSaveEditor
         [ObservableProperty]
         private string? _statusText;
 
-        protected BaseViewModel(SaveGameState saveGameState)
+        protected BaseViewModel(SaveGameState saveGameState, SaveDirectoryService saveDirectoryService)
         {
             _saveGameService = new SaveGameService();
             _saveGameState = saveGameState;
+            _saveDirectoryService = saveDirectoryService;
             _saveGameState.DataChanged += OnSharedDataChanged;
             PropertyChanged += OnViewModelPropertyChanged;
+        }
+
+        protected void LoadCurrentDocument()
+        {
+            _loadedFilePath = _saveGameState.LoadedFilePath;
+            _originalContent = _saveGameState.OriginalContent;
+            _saveData = _saveGameState.SaveData;
+            if (_saveData != null) LoadDataIntoProperties();
         }
 
         [RelayCommand]
@@ -35,11 +45,26 @@ namespace SuzerainSaveEditor
         {
             try
             {
-                var fileResult = await FilePicker.Default.PickAsync();
-                if (fileResult == null) return;
+                var saves = _saveDirectoryService.FindSaves();
+                string? selectedPath = null;
+                if (saves.Count > 0)
+                {
+                    var choices = saves.Select(Path.GetFileName).ToArray();
+                    var selected = await Shell.Current.DisplayActionSheet("Choose a save", "Cancel", null, choices);
+                    if (string.IsNullOrEmpty(selected) || selected == "Cancel") return;
+                    selectedPath = saves.First(path => Path.GetFileName(path) == selected);
+                }
+                else
+                {
+                    var fileResult = await FilePicker.Default.PickAsync();
+                    if (fileResult == null) return;
+                    selectedPath = fileResult.FullPath;
+                }
 
-                _loadedFilePath = fileResult.FullPath;
-                await RefreshDataAsync();
+                await _saveGameState.LoadDocumentAsync(selectedPath);
+                _loadedFilePath = _saveGameState.LoadedFilePath;
+                _originalContent = _saveGameState.OriginalContent;
+                _saveData = _saveGameState.SaveData;
                 
                 StatusText = $"Loaded: {Path.GetFileName(_loadedFilePath)}";
             }
@@ -157,7 +182,12 @@ namespace SuzerainSaveEditor
                 return;
             }
 
-            if (e.PropertyName == nameof(StatusText) || e.PropertyName == "SearchText")
+            if (e.PropertyName == nameof(StatusText)
+                || e.PropertyName == "SearchText"
+                || e.PropertyName == "ExhaustiveSearchText"
+                || e.PropertyName == "IsExhaustiveExpanded"
+                || e.PropertyName == "IsWarSupportMiniGuideExpanded"
+                || e.PropertyName == "ExhaustiveSaveStatus")
             {
                 return;
             }

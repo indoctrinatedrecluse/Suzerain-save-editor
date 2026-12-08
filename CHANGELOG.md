@@ -1,3 +1,14 @@
+v2.0.0
+
+- Added a Neutral Lens Story editor tab for story-specific values and switches.
+- Added searchable Exhaustive Lists to the Base Game, Rizia DLC, and Neutral Lens Story tabs, grouped by category with contextual notes.
+- Added a Save Browser that finds saves in the configured or default folder and loads selections into every editor tab.
+- Added the Rizia War Support Mini Guide with categorized speech choices for the war address.
+- Added support for editing the Neutral Lens TV rating history array, including in Raw Save Editing.
+- Expanded the preset Base Game and Rizia variable collections with additional categories and guidance.
+
+---
+
 v1.2.0
 
 - Expanded the Base Game editor with Prologue, relationship, constitutional reform, international-empathy, and military expansion/modernization options.

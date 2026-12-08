@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:SuzerainSaveEditor"
+             x:Class="SuzerainSaveEditor.NeutralLensStoryPage"
+             x:DataType="local:NeutralLensStoryViewModel"
+             Title="Neutral Lens Story">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="Neutral Lens Story Editor" Style="{StaticResource Headline}" HorizontalOptions="Center" />
+
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                <Button Text="Load Save File" Command="{Binding LoadSaveFileCommand}" />
+                <Button Text="Refresh" Command="{Binding RefreshDataCommand}" />
+                <Button Text="Save Changes" Command="{Binding SaveSaveFileCommand}" />
+                <Button Text="Export As..." Command="{Binding ExportSaveFileCommand}" />
+            </HorizontalStackLayout>
+            <Label Text="{Binding StatusText}" HorizontalOptions="Center" FontAttributes="Bold" TextColor="Green" />
+
+            <VerticalStackLayout BindableLayout.ItemsSource="{Binding Groups}" Spacing="15">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="local:NeutralLensGroup">
+                        <Border Padding="15">
+                            <VerticalStackLayout Spacing="10">
+                                <Label Text="{Binding Name}" FontAttributes="Bold" FontSize="18" />
+                                <VerticalStackLayout BindableLayout.ItemsSource="{Binding Variables}" Spacing="8">
+                                    <BindableLayout.ItemTemplate>
+                                        <DataTemplate x:DataType="local:NeutralLensVariable">
+                                            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                                                <VerticalStackLayout Grid.Column="0" VerticalOptions="Center" Spacing="1">
+                                                    <Label Text="{Binding Label}" />
+                                                    <Label Text="{Binding Subtext}" FontSize="10" TextColor="{Binding SubtextColor}" IsVisible="{Binding HasSubtext}" />
+                                                </VerticalStackLayout>
+                                                <Entry Grid.Column="1" WidthRequest="100" Keyboard="Numeric" Text="{Binding ValueText, Mode=TwoWay}">
+                                                    <Entry.Triggers>
+                                                        <DataTrigger TargetType="Entry" Binding="{Binding IsBoolean}" Value="True">
+                                                            <Setter Property="IsVisible" Value="False" />
+                                                        </DataTrigger>
+                                                    </Entry.Triggers>
+                                                </Entry>
+                                                <Switch Grid.Column="1" IsToggled="{Binding BooleanValue, Mode=TwoWay}" IsVisible="{Binding IsBoolean}" />
+                                            </Grid>
+                                        </DataTemplate>
+                                    </BindableLayout.ItemTemplate>
+                                </VerticalStackLayout>
+                            </VerticalStackLayout>
+                        </Border>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+
+            <Border Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto" ColumnSpacing="10">
+                        <Label Grid.Row="0" Grid.Column="0" Text="Exhaustive List" FontAttributes="Bold" FontSize="18" VerticalOptions="Center" />
+                        <Button Grid.Row="0" Grid.Column="1" Text="Expand / Collapse" Command="{Binding ToggleExhaustiveListCommand}" />
+                        <Label Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" Text="Self-Edit, Unlabelled variables" FontSize="10" TextColor="Blue" />
+                    </Grid>
+                    <Label Text="{Binding ExhaustiveDisclaimer}" FontSize="10" TextColor="Red" />
+
+                    <VerticalStackLayout IsVisible="{Binding IsExhaustiveExpanded}" Spacing="10">
+                        <SearchBar Placeholder="Search variable names..." Text="{Binding ExhaustiveSearchText}" />
+                        <Label Text="{Binding ExhaustiveSaveStatus}" FontSize="12" TextColor="DarkGoldenrod" />
+                        <VerticalStackLayout BindableLayout.ItemsSource="{Binding ExhaustiveGroups}" Spacing="12">
+                            <BindableLayout.ItemTemplate>
+                                <DataTemplate x:DataType="local:ExhaustiveListGroup">
+                                    <VerticalStackLayout IsVisible="{Binding IsVisible}" Spacing="5">
+                                        <Label Text="{Binding Name}" FontAttributes="Bold" FontSize="16" />
+                                        <Label Text="{Binding Subtext}" FontSize="10" TextColor="Gray" IsVisible="{Binding HasSubtext}" />
+                                        <VerticalStackLayout BindableLayout.ItemsSource="{Binding VisibleVariables}" Margin="16,0,0,0" Spacing="5">
+                                            <BindableLayout.ItemTemplate>
+                                                <DataTemplate x:DataType="local:ExhaustiveListVariable">
+                                                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10" Padding="0,2">
+                                                        <VerticalStackLayout Grid.Column="0" VerticalOptions="Center" Spacing="1">
+                                                            <Label Text="{Binding Key}" FontSize="12" />
+                                                            <Label Text="{Binding Subtext}" FontSize="10" TextColor="Gray" IsVisible="{Binding HasSubtext}" />
+                                                            <Label Text="{Binding AvailabilityText}" FontSize="10" TextColor="DarkGoldenrod" IsVisible="{Binding IsUnavailable}" />
+                                                        </VerticalStackLayout>
+                                                        <Entry Grid.Column="1" WidthRequest="150" Keyboard="Text" Text="{Binding ValueText, Mode=TwoWay}" IsEnabled="{Binding IsAvailable}" TextColor="{Binding IsValid, Converter={StaticResource InverseBoolConverter}}">
+                                                            <Entry.Triggers>
+                                                                <DataTrigger TargetType="Entry" Binding="{Binding IsBoolean}" Value="True">
+                                                                    <Setter Property="IsVisible" Value="False" />
+                                                                </DataTrigger>
+                                                            </Entry.Triggers>
+                                                        </Entry>
+                                                        <Switch Grid.Column="1" IsToggled="{Binding BooleanValue, Mode=TwoWay}" IsVisible="{Binding IsBoolean}" IsEnabled="{Binding IsAvailable}" />
+                                                    </Grid>
+                                                </DataTemplate>
+                                            </BindableLayout.ItemTemplate>
+                                        </VerticalStackLayout>
+                                    </VerticalStackLayout>
+                                </DataTemplate>
+                            </BindableLayout.ItemTemplate>
+                        </VerticalStackLayout>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -5,6 +5,7 @@ namespace SuzerainSaveEditor;
 
 public sealed class SaveGameState
 {
+    private readonly SaveGameService _saveGameService = new();
     public string? LoadedFilePath { get; private set; }
     public string? OriginalContent { get; private set; }
     public Dictionary<string, object>? SaveData { get; private set; }
@@ -17,6 +18,13 @@ public sealed class SaveGameState
         OriginalContent = content;
         SaveData = data;
         DataChanged?.Invoke(this, EventArgs.Empty);
+    }
+
+    public async Task LoadDocumentAsync(string filePath)
+    {
+        var content = await _saveGameService.LoadSaveGameAsync(filePath);
+        var data = _saveGameService.ParseSaveGame(content);
+        SetDocument(filePath, content, data);
     }
 
     public void NotifyDataChanged()

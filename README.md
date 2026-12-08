@@ -73,8 +73,8 @@ The equivalent shell commands are:
 For releases, use `push.ps1` with the version tag and required signing mode:
 
 ```powershell
-.\push.ps1 v1.4.0 sign
-.\push.ps1 v1.4.0 nosign
+.\push.ps1 v2.0.0 sign
+.\push.ps1 v2.0.0 nosign
 ```
 
 The tag is annotated with the selected mode, and the release workflow reads it before building. For local builds, `sign` creates an ephemeral self-signed certificate. For GitHub releases, `sign` uses configured certificate secrets when available; if they are missing, the release proceeds unsigned. With `nosign`, signing is skipped.

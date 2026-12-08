@@ -1,0 +1,2394 @@
+[
+  {
+    "name": "Personal Wealth",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Ilias_PersonalWealth",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_PersonalWealth_Max",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_PersonalWealth_Min",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_PersonalWealthModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.PersonalWealth_Modifier_Endorsements",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.PersonalWealth_Modifier_Ratings",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.PersonalWealth_Modifier_Rent",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.PersonalWealth_Modifier_Salary",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "TV Budget",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.TV_Budget",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Budget_Max",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Budget_Min",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_BudgetModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Budget_Modifier_ExpandedDeal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Budget_Modifier_Insurance",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Budget_Modifier_Lawsuits",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Budget_Modifier_LesFruit",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Budget_Modifier_RatingsHigh",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Budget_Modifier_RatingsLow",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Budget_Modifier_Sponsorships",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Stress and mental health",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Ilias_Stress",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_Stress_Max",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_Stress_Min",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_StressModifiersTotal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_StressTier",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_StressEpisodesOnAir",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.StressThreshold_Tier1",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.StressThreshold_Tier2",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Stress modifiers per turn",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Stress_Modifier_Healing",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_Home",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_Lawsuit",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_NewApartment",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_Nightmares",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_NightmaresWorst",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_RatingsHigh",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_RatingsLow",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_RenataBrokenUp",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_RenataGuilt",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_RenataRomance",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_RenataSuspended",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_RestCure",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Stress_Modifier_TuomasLost",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Medical treatment and other conditions",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Ilias_NewApartment",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_NightmaresTreated",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_Prescription_Taken",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_RestCure",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_ElectroshockTherapy",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_DoctorsAdvice_Happened",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_BeatenUp",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_BeatenUp_Bad",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_BeatenUp_Publicized",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_BeatenUp_ReportedToPolice",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.PassOut_Happened",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Personal values and journalistic integrity",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Ilias_Edge",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_Humanism",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_Humor",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_Indecisiveness",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_Integrity",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_Pressure",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Ilias_Truth",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Personal values per turn",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStoryIsolated.Turn1_Edge",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn1_Humanism",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn1_Pressure",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn1_Truth",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn2_Edge",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn2_Humanism",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn2_Pressure",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn2_Truth",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn3_Edge",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn3_Humanism",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn3_Pressure",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn3_Truth",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_Edge",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_Humanism",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_Pressure",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_Truth",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn5_Edge",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn5_Humanism",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn5_Pressure",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn5_Truth",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Editorial review and journalistic identity",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.EdReview_Abs_Humanism",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.EdReview_Axis_Edge",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.EdReview_Axis_Humanism",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.EdReview_Axis_Pressure",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.EdReview_Axis_Truth",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.EdReview_BiasLead",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Journalistic identities",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Identity_Advocate",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Identity_Insider",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Identity_Interrogator",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Identity_NoBrand",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Identity_Organ_ATO",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Identity_Organ_CSP",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Identity_Organ_GRACE",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Identity_Record",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Identity_Siren",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Identity_Witness",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Editorial trends",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.EdReview_Trend_Continuing",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.EdReview_Trend_Defining",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.EdReview_Trend_Emerging",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.EdReview_Trend_NoBrand",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.EdReview_Trend_Swing",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.EdReview_Trend_Whiplash",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.EdReview_OrganAssigned",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.EdReview_PostureAssigned",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.EdReview_TrendAssigned",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Renata",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Renata_Relations",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Renata_Flirt",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.RenataToPlayer_BrokenUp",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.RenataToPlayer_Flirt",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.RenataToPlayer_Ilias",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.RenataToPlayer_Romance",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Romantic_Relationship_Exposed_Katia",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_Cheated",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Renata_Suspended",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Renata_Fired",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Renata_Reinstated",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn03_WeekendAway_Strain",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn3_DateNightWithRenata_InLove",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn3_DateWithRenata_MarriageTalk",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_CourtCaseWon_AskRenataToMoveIn",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Epilogue_Renata_RelationshipStrain",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Epilogue_Renata_Left",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Tuomas",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Tuomas_MakeUpCounter",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Tuomas_SharedInfos",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Tuomas_BeatenUp",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Tuomas_DoesntWantToTalk",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Tuomas_HumiliatedIlias",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Tuomas_KeptMention",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Tuomas_MadeUp",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Tuomas_PromisedMention",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Tuomas_Warned",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn03_Rival_Tier",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Turn04_Rival_Tier",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Family",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Father_Debt",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Father_RefusalStreak",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Epilogue_Ilias_HelpedDad",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Epilogue_Ilias_ParentsRetired",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Epilogue_MoveInWithParents",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Others",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Arvos_Relations",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Katia_Relations",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Maro_Relations",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Correspondent relationships",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Relation_Bruna_Morella",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Casian_Sordland",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Cordelia_Rumburg",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Dario_Rizia",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Elias_FreeCities",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Femke_Agnolia",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Gaspar_Zanza",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Ioannadis_Wehlen",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Isabeau_ATO",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Larise_Pales",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Nico_Lespia",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Ralen_Derdia",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Sunaya_Nibiya",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Tarin_Qinal",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Ulrik_Zaerland",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Wendal_Valgsland",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Ylva_Galmland",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Relation_Zinayetuan_CSP",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Correspondents and international coverage",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Active_Correspondents",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Correspondents_Insured",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Decision_Correspondents_GivenRenataControl",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "International correspondents",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Correspondent_Agnolia",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Derdia",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_FreeCities",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Galmland",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Lespia",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Morella",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Nibiya",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Pales",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Qinal",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Rizia",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Rumburg",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Sordland",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Valgsland",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Wehlen",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Zaerland",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Correspondent_Zanza",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Alliance correspondents and wire upgrades",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.ATOCorrespondent",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.CSPCorrespondent",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.GRACECorrespondent",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Decision_ATOWireUpgrade_Happened",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Decision_CSPWireUpgrade_Happened",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Decision_GRACEWireUpgrade_Happened",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Decision_UCCorrepondent_GainAccess",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Correspondent relationships",
+    "subtext": "",
+    "variables": []
+  },
+  {
+    "name": "Sponsorship contracts",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Sponsorship_AdriumCanning",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Sponsorship_GreenAppleTobacco",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Sponsorship_LesFruitUnited",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Sponsorship_Lokami",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Sponsorship_Verinel",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Sponsorship_Seeking",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.TV_Ads",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Sponsor opinion and contractual obligations",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Sponsor_Opinion",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Sponsorship_DealCount",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Sponsorship_Fines",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Sponsorship_Segment_Skipped",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Sponsorship_Skipped_LesFruit",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Sponsorship_Skipped_Personal",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Withdrawal of sponsorships",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Sponsorship_LesFruitWithdrawn",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Sponsorship_PulledOverCoverage",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Sponsorship_Withdrawn",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Sponsorship_Withdrawn_Personal",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn04_Decision_SponsorWalkout_Happened",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Personal sponsorships",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Turn02_Decision_PersonalSponsor_Castellane",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn02_Decision_PersonalSponsor_Ostrow",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn02_Decision_Sponsorship_DealExpanded",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Television ratings and interview timers",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.TV_Rating",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_DangerThreshold",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_HistoricalData",
+        "subtext": "Suggested array values: 0,0,4,6,18,20,21,23,24,19,26",
+        "type": "array"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Indicator",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn01_Leak",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn01_Pilot",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn02_Debate",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn02_Event_Broadcast",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn03_Event_Broadcast_2",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn03_InterviewWithAlvarez",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn03_InterviewWithHegel",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn03_InterviewWithMutele",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn03_SackerInterviewsAlvarez",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn04_Broadcast",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn04_InterviewWithAregawi",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.TV_Rating_Snapshot_Turn04_InterviewWithSurya",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Summit_Rating",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Turn5_Ratings_High",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Interview timers",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStoryIsolated.Turn2_Debate_Timer",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn2_InterviewAlvarez_Timer",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn3_InterviewHegel_Timer",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn3_InterviewMutele_Timer",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_InterviewAregawi_Timer",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_InterviewDara_Timer",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Interview performance",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStoryIsolated.Turn4_AndreossyMeeting_CrewGoodwill",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_AndreossyMeeting_Trust",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_InterviewDara_Displeasure",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_InterviewDara_Favor",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_InterviewDara_IliasFrustrationCount",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_InterviewDara_IliasSnapped",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn4_InterviewAregawi_Stress",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Surya_Displeasure",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Political bias and historical bias",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Turn2_BiasBand_ATO",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Turn2_BiasBand_CSP",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Turn2_BiasBand_GRACE",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Turn3_BiasBand_ATO",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Turn3_BiasBand_CSP",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Turn3_BiasBand_GRACE",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Turn4_BiasBand_ATO",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Turn4_BiasBand_CSP",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Turn4_BiasBand_GRACE",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Pilot_Bias_Pales",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Arcasia",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_ATO",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Bludish",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_CSP",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_GRACE",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Kyrute",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Lespia",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Lespia_ProAlvarez",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Morella",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Pales",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Religion",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Rika",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Rika_Mutele",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Rizia",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Rumburg",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Sordland",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_SuryaWedding",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Valgsland",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Valgsland_Hegel",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Wehlen",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Bias_Zaerland",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Main investigations",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Investigation_Kyrute",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Investigation_Lespia",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Investigation_Valgsland",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Lespian corruption",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.LespiaLeak_DiscoveredFidalco",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.LespiaLeak_DiscoveredSarconi",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.LespiaLeak_Fidalco_Buried",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.LespiaLeak_NamedFidalco",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.LespiaLeak_NamedSarconi",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.LespiaLeak_RevealedLespianBribe",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.LespiaLeak_SarconiEvidence_ClearedByLegal",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.LespiaLeak_Sarconi_NoEvidence",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Valgsland investigation",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Valgsland_Evidence",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Valgsland_Evidence_2",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Valgsland_Evidence_3",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Valgsland_Evidence_4",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Valgsland_IslandCrewSent",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Valgsland_LeadFromArcasia",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Valgsland_PressRevoked",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Valgsland_RevealedEvidence",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Valgsland_RevealedEvidence_3",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Valgsland_RevealedEvidence_4_ANShipmentPapers",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Kyrutean corruption",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Kyrute_Banker_Evidence",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Kyrute_Lead_1",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Kyrute_Lead_2",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Kyrute_Lead_Banker",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Kyrute_Lead_ReducedInspections_Banks",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Kyrute_Lead_ReducedInspections_Cargo",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Kyrute_Revealed_BankOfKonstantiumPapers",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Broadcast_Revealed_Kyrutean_BankOversight",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Broadcast_Revealed_Kyrutean_CargoOversight",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Broadcast_Revealed_Kyrutean_LespiaCollusion",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Broadcast_Revealed_Kyrutean_PMLink",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Other evidence",
+    "subtext": "Avoid enabling every evidence or safety flag simultaneously, as several of these clearly describe potentially conflicting outcomes",
+    "variables": [
+      {
+        "key": "MediaStory.Evidence_NuamMiss",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Evidence_NuamTest",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Evidence_RavnosCargo",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Bombing_ANInvestigation_ValgishEvidence",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Discovered_LoukasDirt",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Correspondent safety and investigations",
+    "subtext": "Avoid enabling every evidence or safety flag simultaneously, as several of these clearly describe potentially conflicting outcomes",
+    "variables": [
+      {
+        "key": "MediaStory.Derdia_Exposure",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Galmland_Scrutiny",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Qinal_Risk",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStory.Wehlen_RegimeSuspicion",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Derdia",
+    "subtext": "Avoid enabling every evidence or safety flag simultaneously, as several of these clearly describe potentially conflicting outcomes",
+    "variables": [
+      {
+        "key": "MediaStory.Derdia_CorrespondentDetained",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Derdia_NetworkEstablished",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Derdia_Ralen_Detained",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Derdia_Ralen_Imprisoned",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Derdia_Ralen_Killed",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Derdia_Ralen_Safe",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Derdia_Reels_Full",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Derdia_Reels_HiddenOnly",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Derdia_Reels_HiddenSafe",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Derdia_Reels_Partial",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Galmland",
+    "subtext": "Avoid enabling every evidence or safety flag simultaneously, as several of these clearly describe potentially conflicting outcomes",
+    "variables": [
+      {
+        "key": "MediaStory.Galmland_Doctor_Detained",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Galmland_Doctor_Reassigned",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Galmland_Doctor_Safe",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Galmland_Ylva_Accredited",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Galmland_Ylva_Expelled",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Galmland_Ylva_Suspended",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Galmland_WHRAccessLost",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Galmland_Material_Full",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Galmland_Material_LedgerOnly",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Galmland_Material_None",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Galmland_Material_Partial",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Qinal",
+    "subtext": "Avoid enabling every evidence or safety flag simultaneously, as several of these clearly describe potentially conflicting outcomes",
+    "variables": [
+      {
+        "key": "MediaStory.Qinal_Fate_Missing",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Qinal_Fate_Returned",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Qinal_Fate_Safe",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Qinal_Fate_Wounded",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Qinal_TarinFound",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Qinal_Material_Full",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Qinal_Material_Notebook",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Qinal_Material_Partial",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Qinal_LaunchAccess",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Wehlen",
+    "subtext": "Avoid enabling every evidence or safety flag simultaneously, as several of these clearly describe potentially conflicting outcomes",
+    "variables": [
+      {
+        "key": "MediaStory.Wehlen_AccessRevoked",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Wehlen_ExpelledHome",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Wehlen_ExpelledToRumburg",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Wehlen_BrzanArrested",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Wehlen_RybakArrested",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Wehlen_NamesConfirmed",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Wehlen_ListCorroborated",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Wehlen_Footage_Held",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Wehlen_Footage_Smuggled",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Wehlen_Footage_Split",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Wehlen_Footage_Submitted",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Lawsuits, employment and cancellation",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.NeutralLens_Shutdown",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.NeutralLens_Sued",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.NeutralLens_Sued_NetworkPays",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.TNL_CancellationThreat",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.TNL_Cancelled",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn05_CourtCaseWon",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_Office_Season_Renewed",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_ReportsAtTheOffice_LicenseRevoked",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_Fired",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_Reinstated",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ilias_WillGetArrested",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn04_Zanza_Arrested",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn04_Zanza_PaidOwnBail",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Employment of other characters",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Maro_Fired",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Maro_Reinstated",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Loukas_Fired",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Loukas_Reported",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Appointment of a new director",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.NewDirector_Ilias",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.NewDirector_Katia",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.NewDirector_Renata",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Journalism awards",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Award_BestInterview",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Award_HumanistRecognition",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Award_IntegrityPrize",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Award_InvestigativeCitation",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Award_OrganReckoning",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Award_RatingsCrown",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Award_ViewersChoice",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Award lobbying",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Turn05_AwardLobby_Humanist",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn05_AwardLobby_Integrity",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn05_AwardLobby_Interview",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn05_AwardLobby_ViewersChoice",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_Invited_JournalismAwards",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Award counters",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStoryIsolated.Turn5_Ending_JournalismAwards_1On1AwardCount",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn5_Ending_JournalismAwards_TNLAwardCount",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn5_Ending_JournalismAwards_CocktailTimer",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn5_JournalismAwards_Speech_ThankedCount",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  },
+  {
+    "name": "Main endings",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Ending_Adrium",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ending_Arcasia",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ending_Arrest",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ending_HighWealth",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ending_InosAdriumer",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ending_Teaching",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ending_TNLShutdown",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Ending_Valgsland",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Career opportunities",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Turn5_JobOffer_ExecutiveProducer",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_JobOffer_InvestigativeCorrespondent",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_JobOffer_InvestigativeEditor",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_JobOffer_PoliticalCorrespondent",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_JobOffer_SpecialCorrespondent",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_TalkWithTuomas_AcceptJobOffer",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Political career",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Turn5_MeetingWithOpposition",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_MeetingWithOpposition_JoinParliament",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_MeetingWithOpposition_YesDeal",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_InosAdriumer_UnlockPartyJob",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_InosAdriumer_FutureMediaDeal",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Epilogue_Election_HetiWon",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Epilogue outcomes",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStoryIsolated.Epilogue_Ilias_BigShot",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Epilogue_Ilias_Journalist",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Epilogue_Ilias_TNL",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Epilogue_Ilias_Uncommitted",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Epilogue_PleadedGuilty",
+        "subtext": "",
+        "type": "boolean"
+      }
+    ]
+  },
+  {
+    "name": "Summit",
+    "subtext": "",
+    "variables": [
+      {
+        "key": "MediaStory.Turn5_Summit_ATOAccess",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_Summit_ATOConcession",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_Summit_CSPAccess",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_Summit_CSPConcession",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_Summit_MutualConcession",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_Summit_Attended",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_Summit_KickedOut",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStory.Turn5_Summit_InosAdriumer_AgreedToInterview",
+        "subtext": "",
+        "type": "boolean"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn5_Summit_InosOpinion",
+        "subtext": "",
+        "type": "value"
+      },
+      {
+        "key": "MediaStoryIsolated.Turn5_Summit_Questions_Asked",
+        "subtext": "",
+        "type": "value"
+      }
+    ]
+  }
+]

@@ -23,13 +23,20 @@ public static class MauiProgram
 
         builder.Services.AddSingleton<BaseGamePage>();
         builder.Services.AddSingleton<SaveGameState>();
+        builder.Services.AddSingleton<SaveDirectoryService>();
         builder.Services.AddSingleton<BaseGameViewModel>();
         
         builder.Services.AddSingleton<RiziaPage>();
         builder.Services.AddSingleton<RiziaViewModel>();
 
+        builder.Services.AddSingleton<NeutralLensStoryPage>();
+        builder.Services.AddSingleton<NeutralLensStoryViewModel>();
+
         builder.Services.AddSingleton<RawSavePage>();
         builder.Services.AddSingleton<RawSaveViewModel>();
+
+        builder.Services.AddSingleton<SaveBrowserPage>();
+        builder.Services.AddSingleton<SaveBrowserViewModel>();
 
 		return builder.Build();
 	}

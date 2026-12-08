@@ -33,6 +33,14 @@ namespace SuzerainSaveEditor
                     data[key] = value;
                 }
             }
+
+            // The Neutral Lens save stores TV rating history as a quoted, comma-separated integer array.
+            var arrayRegex = new Regex(@"\[\\\""(?<key>[\w\._-]+)\\\""\]\s*=\s*\\\""(?<value>-?\d+(?:,-?\d+)*)\\\""");
+            foreach (Match match in arrayRegex.Matches(content))
+            {
+                data[match.Groups["key"].Value] = match.Groups["value"].Value;
+            }
+
             return data;
         }
 
@@ -62,6 +70,12 @@ namespace SuzerainSaveEditor
                 return true;
             }
 
+            if (Regex.IsMatch(value, @"^-?\d+(?:,-?\d+)*$"))
+            {
+                parsedValue = value;
+                return true;
+            }
+
             parsedValue = string.Empty;
             return false;
         }
@@ -73,6 +87,17 @@ namespace SuzerainSaveEditor
             var newContent = originalContent;
             foreach (var pair in modifiedValues)
             {
+                if (pair.Value is string arrayValue && Regex.IsMatch(arrayValue, @"^-?\d+(?:,-?\d+)*$"))
+                {
+                    var serializedKey = $"[\\\"{pair.Key}\\\"]";
+                    const string escapedQuote = "\\\"";
+                    var quoteToken = Regex.Escape(escapedQuote);
+                    var arrayPattern = $"({Regex.Escape(serializedKey)}\\s*=\\s*){quoteToken}-?\\d+(?:,-?\\d+)*{quoteToken}";
+                    newContent = Regex.Replace(newContent, arrayPattern,
+                        match => match.Groups[1].Value + escapedQuote + arrayValue + escapedQuote);
+                    continue;
+                }
+
                 // Regex updated to handle optional whitespace.
                 string pattern = $@"(\[\\\""{Regex.Escape(pair.Key)}\\\""\]\s*=\s*)([\w\.-]+|true|false)";
                 string replacement = $"${{1}}{FormatValue(pair.Value)}";

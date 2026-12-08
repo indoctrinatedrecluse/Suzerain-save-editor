@@ -16,9 +16,17 @@
             ContentTemplate="{DataTemplate local:RiziaPage}"
             Route="RiziaPage" />
         <ShellContent
+            Title="Neutral Lens Story"
+            ContentTemplate="{DataTemplate local:NeutralLensStoryPage}"
+            Route="NeutralLensStoryPage" />
+        <ShellContent
             Title="Raw Save Editing"
             ContentTemplate="{DataTemplate local:RawSavePage}"
             Route="RawSavePage" />
+        <ShellContent
+            Title="Save Browser"
+            ContentTemplate="{DataTemplate local:SaveBrowserPage}"
+            Route="SaveBrowserPage" />
     </TabBar>
 
 </Shell>

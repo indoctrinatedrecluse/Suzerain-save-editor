@@ -16,8 +16,8 @@
 
 		<ApplicationTitle>SuzerainSaveEditor</ApplicationTitle>
 		<ApplicationId>com.companyname.suzerainsaveeditor</ApplicationId>
-		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
-		<ApplicationVersion>1</ApplicationVersion>
+		<ApplicationDisplayVersion>2.0.0</ApplicationDisplayVersion>
+		<ApplicationVersion>2</ApplicationVersion>
 		<WindowsPackageType>None</WindowsPackageType>
 
 		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">15.0</SupportedOSPlatformVersion>
@@ -41,6 +41,12 @@
 		<MauiImage Update="Resources\Images\dotnet_bot.png" Resize="True" BaseSize="300,185" />
 		<MauiFont Include="Resources\Fonts\*" />
 		<MauiAsset Include="Resources\Raw\**" LogicalName="%(RecursiveDir)%(Filename)%(Extension)" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<EmbeddedResource Include="Data\BaseGameExhaustiveCatalog.json" />
+		<EmbeddedResource Include="Data\RiziaExhaustiveCatalog.json" />
+		<EmbeddedResource Include="Data\NeutralLensExhaustiveCatalog.json" />
 	</ItemGroup>
 
 	<ItemGroup>
