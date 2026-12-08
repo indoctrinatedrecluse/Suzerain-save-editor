@@ -1,3 +1,9 @@
+v2.1.0
+
+- Migrated the app to .NET 11 and updated the Windows release workflow and build scripts.
+- Fixed Cygwin and Git Bash builds by using stable LF line endings and Windows-compatible paths for code signing.
+
+---
 v2.0.1
 
 - Replaced the default app artwork with a custom Suzerain-inspired crest and applied it to the app icon and Windows title bar.
