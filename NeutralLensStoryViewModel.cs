@@ -1,6 +1,7 @@
 using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Globalization;
+using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 
 namespace SuzerainSaveEditor;
@@ -87,7 +88,7 @@ public sealed class NeutralLensVariable : INotifyPropertyChanged
     private void OnPropertyChanged(string propertyName) => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
 }
 
-public sealed class NeutralLensStoryViewModel : BaseViewModel
+public partial class NeutralLensStoryViewModel : BaseViewModel
 {
     public NeutralLensStoryViewModel(SaveGameState saveGameState, SaveDirectoryService saveDirectoryService) : base(saveGameState, saveDirectoryService)
     {
