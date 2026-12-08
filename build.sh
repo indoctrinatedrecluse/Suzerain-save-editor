@@ -13,6 +13,13 @@ if [ "$signing_mode" != "sign" ] && [ "$signing_mode" != "nosign" ]; then
     exit 1
 fi
 
+# Resolve paths relative to this script so it can be launched from any directory.
+script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+if [ -z "$script_dir" ] || ! cd -- "$script_dir"; then
+    echo "Unable to locate the project directory." >&2
+    exit 1
+fi
+
 case "$(uname -s 2>/dev/null)" in
     CYGWIN*|MINGW*|MSYS*) ;;
     *) echo "This script publishes the Windows x64 app. Run it from Windows using PowerShell, Git Bash, or Cygwin." >&2; exit 1 ;;
@@ -58,8 +65,7 @@ fi
 # Publish the single-file executable
 echo "Publishing the application (Release mode, Windows x64)..."
 # The publish command will implicitly run restore again, which is expected.
-dotnet publish -f net11.0-windows10.0.19041.0 -c Release
-if [ $? -ne 0 ]; then
+if ! dotnet publish -f net11.0-windows10.0.19041.0 -c Release; then
     echo "Failed to publish the application."
     exit 1
 fi
@@ -68,8 +74,15 @@ publish_path="bin/Release/net11.0-windows10.0.19041.0/win-x64/publish"
 executable_path="$publish_path/SuzerainSaveEditor.exe"
 
 if [ "$signing_mode" = "sign" ] && command -v pwsh &> /dev/null; then
+    if ! command -v cygpath &> /dev/null; then
+        echo "cygpath is required to pass Windows paths to PowerShell from Cygwin or Git Bash." >&2
+        exit 1
+    fi
+
+    signing_script_path="$(cygpath -aw "$script_dir/sign-windows-executable.ps1")" || exit 1
+    executable_windows_path="$(cygpath -aw "$script_dir/$executable_path")" || exit 1
     export CODE_SIGNING_GENERATE_SELF_SIGNED=true
-    if ! pwsh -File "./sign-windows-executable.ps1" -ExecutablePath "$executable_path"; then
+    if ! pwsh -File "$signing_script_path" -ExecutablePath "$executable_windows_path"; then
         echo "Code signing failed."
         exit 1
     fi
