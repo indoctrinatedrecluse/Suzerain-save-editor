@@ -28,6 +28,7 @@ jobs:
       - name: Read release signing mode
         id: signing-mode
         run: |
+          git fetch --force origin "refs/tags/${{ github.ref_name }}:refs/tags/${{ github.ref_name }}"
           $mode = (git tag -l "${{ github.ref_name }}" --format="%(contents)").Trim()
           if ($mode -ne "sign" -and $mode -ne "nosign") {
             throw "Release tag must be annotated with signing mode 'sign' or 'nosign'."
