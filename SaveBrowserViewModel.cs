@@ -11,11 +11,13 @@ public sealed class SaveFileEntry
     {
         FullPath = fullPath;
         FileName = Path.GetFileName(fullPath);
-        LastModified = File.GetLastWriteTime(fullPath).ToString("g");
+        LastModifiedAt = File.GetLastWriteTime(fullPath);
+        LastModified = LastModifiedAt.ToString("g");
     }
 
     public string FullPath { get; }
     public string FileName { get; }
+    public DateTime LastModifiedAt { get; }
     public string LastModified { get; }
 }
 
@@ -39,16 +41,45 @@ public partial class SaveBrowserViewModel : ObservableObject
     [ObservableProperty]
     private string _statusText = string.Empty;
 
+    [ObservableProperty]
+    private string _selectedSortOption = "Date modified (newest first)";
+
+    public IReadOnlyList<string> SortOptions { get; } = new[]
+    {
+        "Date modified (newest first)",
+        "Date modified (oldest first)",
+        "Name (A to Z)",
+        "Name (Z to A)"
+    };
+
+    partial void OnSelectedSortOptionChanged(string value) => SortSaves();
+
     [RelayCommand]
     public void RefreshSaves()
     {
         Saves.Clear();
         foreach (var path in _saveDirectoryService.FindSaves())
             Saves.Add(new SaveFileEntry(path));
+        SortSaves();
 
         DirectoryText = _saveDirectoryService.EffectiveDirectory ??
                         $"Default folder not found: {_saveDirectoryService.DefaultDirectory}";
         StatusText = Saves.Count == 0 ? "No matching save files found." : $"Found {Saves.Count} save file(s).";
+    }
+
+    private void SortSaves()
+    {
+        IOrderedEnumerable<SaveFileEntry> ordered = SelectedSortOption switch
+        {
+            "Date modified (oldest first)" => Saves.OrderBy(save => save.LastModifiedAt),
+            "Name (A to Z)" => Saves.OrderBy(save => save.FileName, StringComparer.OrdinalIgnoreCase),
+            "Name (Z to A)" => Saves.OrderByDescending(save => save.FileName, StringComparer.OrdinalIgnoreCase),
+            _ => Saves.OrderByDescending(save => save.LastModifiedAt)
+        };
+
+        var sorted = ordered.ToArray();
+        Saves.Clear();
+        foreach (var save in sorted) Saves.Add(save);
     }
 
     [RelayCommand]

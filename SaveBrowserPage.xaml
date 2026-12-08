@@ -19,6 +19,12 @@
                     </HorizontalStackLayout>
                 </VerticalStackLayout>
             </Border>
+            <Border Padding="12">
+                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12" VerticalOptions="Center">
+                    <Label Text="Sort saves" FontAttributes="Bold" VerticalOptions="Center" />
+                    <Picker Grid.Column="1" Title="Choose sort order" ItemsSource="{Binding SortOptions}" SelectedItem="{Binding SelectedSortOption}" />
+                </Grid>
+            </Border>
             <Label Text="{Binding StatusText}" HorizontalOptions="Center" FontAttributes="Bold" TextColor="Green" />
             <VerticalStackLayout BindableLayout.ItemsSource="{Binding Saves}" Spacing="10">
                 <BindableLayout.ItemTemplate>

@@ -1,4 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg width="456" height="456" viewBox="0 0 456 456" version="1.1" xmlns="http://www.w3.org/2000/svg">
-    <rect x="0" y="0" width="456" height="456" fill="#512BD4" />
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="456" viewBox="0 0 456 456">
+  <rect width="456" height="456" rx="92" fill="#261d20"/>
+  <path d="M48 0h360a48 48 0 0 1 48 48v360a48 48 0 0 1-48 48H48a48 48 0 0 1-48-48V48A48 48 0 0 1 48 0Z" fill="#6e2631"/>
+  <path d="M0 328c72-32 142-47 228-47s156 15 228 47v80a48 48 0 0 1-48 48H48a48 48 0 0 1-48-48Z" fill="#261d20" opacity=".55"/>
 </svg>

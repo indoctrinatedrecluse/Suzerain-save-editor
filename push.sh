@@ -2,7 +2,7 @@
 set -e
 
 if [ "$#" -ne 2 ] || [[ ! "$1" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { [ "$2" != "sign" ] && [ "$2" != "nosign" ]; }; then
-    echo "Usage: ./push.sh v2.0.0 [sign|nosign]"
+    echo "Usage: ./push.sh v2.0.1 [sign|nosign]"
     exit 1
 fi
 

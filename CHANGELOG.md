@@ -1,3 +1,10 @@
+v2.0.1
+
+- Replaced the default app artwork with a custom Suzerain-inspired crest and applied it to the app icon and Windows title bar.
+- Added Save Browser sorting by modified date and filename in ascending or descending order.
+
+---
+
 v2.0.0
 
 - Added a Neutral Lens Story editor tab for story-specific values and switches.
