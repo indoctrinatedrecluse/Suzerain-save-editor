@@ -20,7 +20,7 @@ jobs:
       - name: Setup .NET
         uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '8.0.x'
+          dotnet-version: '11.0.x'
 
       - name: Install MAUI Workloads
         run: dotnet workload restore
@@ -39,7 +39,7 @@ jobs:
       - name: Build and Publish
         run: |
           dotnet restore
-          dotnet publish -f net8.0-windows10.0.19041.0 -c Release --self-contained -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:PublishTrimmed=false -p:RuntimeIdentifier=win-x64
+          dotnet publish -f net11.0-windows10.0.19041.0 -c Release --self-contained -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:PublishTrimmed=false -p:RuntimeIdentifier=win-x64
         shell: pwsh
 
       - name: Sign Windows executable
@@ -51,7 +51,7 @@ jobs:
           CODE_SIGNING_GENERATE_SELF_SIGNED: "false"
         run: |
           & "$env:GITHUB_WORKSPACE\sign-windows-executable.ps1" `
-            -ExecutablePath "$env:GITHUB_WORKSPACE\bin\Release\net8.0-windows10.0.19041.0\win-x64\publish\SuzerainSaveEditor.exe"
+            -ExecutablePath "$env:GITHUB_WORKSPACE\bin\Release\net11.0-windows10.0.19041.0\win-x64\publish\SuzerainSaveEditor.exe"
           if ($LASTEXITCODE -ne 0) {
             throw "Code signing failed."
           }
@@ -60,7 +60,7 @@ jobs:
       - name: Create GitHub Release and Upload Asset
         uses: softprops/action-gh-release@v2
         with:
-          files: bin/Release/net8.0-windows10.0.19041.0/win-x64/publish/SuzerainSaveEditor.exe
+          files: bin/Release/net11.0-windows10.0.19041.0/win-x64/publish/SuzerainSaveEditor.exe
           tag_name: ${{ github.ref_name }}
           name: Release ${{ github.ref_name }}
           body_path: CHANGELOG.md

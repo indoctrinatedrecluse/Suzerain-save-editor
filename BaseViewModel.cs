@@ -50,7 +50,7 @@ namespace SuzerainSaveEditor
                 if (saves.Count > 0)
                 {
                     var choices = saves.Select(Path.GetFileName).ToArray();
-                    var selected = await Shell.Current.DisplayActionSheet("Choose a save", "Cancel", null, choices);
+                    var selected = await Shell.Current.DisplayActionSheetAsync("Choose a save", "Cancel", null, choices);
                     if (string.IsNullOrEmpty(selected) || selected == "Cancel") return;
                     selectedPath = saves.First(path => Path.GetFileName(path) == selected);
                 }
