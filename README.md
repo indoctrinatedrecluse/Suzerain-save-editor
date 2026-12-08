@@ -1,80 +1,73 @@
-﻿# Suzerain Save Editor
+# Suzerain Save Editor
 
-A simple desktop application for editing your Suzerain save files. This tool supports both the base game (Sordland) and the Rizia DLC, allowing you to modify various game parameters to customize your playthrough.
+A Windows desktop app for viewing and editing Suzerain save files. It provides structured editors for the base game, the Rizia DLC, and The Neutral Lens story, along with a save browser and a raw save editor.
 
-### Disclaimer - IMPORTANT!
+> **Back up your saves before editing.** Some variables can have unexpected effects or make a save unusable. After editing, return to the game's main menu and load the save there; reloading from the pause menu may not apply all changes.
 
-If changes are not reflected, or even in general, always go back to main menu and reload the save file from there, not from the pause menu. Especially on the Active save. The save editor works, one just needs to read this disclaimer!
+## Editors
 
-## Features
+### Base Game
 
-### Base Game (Sordland)
-- **Core Stats:** Edit your Government Budget, Personal Wealth, Country Unrest, Public Opinion, and Bludish Opinion.
-- **Politics & Reform:** Influence the Assembly and Supreme Court votes for your constitutional amendments. Ensure key political figures like Albin and Gloria are convinced.
-- **Economy:** Adjust the economic status of all four major regions (Agnland, Bergia, Lorren, Gruni).
-- **Military:** Manage the expansion and modernization of your Army, Navy, and Airforce.
+Edit common campaign values and grouped story, political, economic, military, and relationship variables. The **Exhaustive List** at the bottom provides a searchable, grouped list of additional base-game variables with contextual notes where available.
 
 ### Rizia DLC
-- **National Resources:** Control Rizia's Budget, Authority, and Energy levels.
-- **Military Power:** Modify your total military units (Infantry, Tanks, Ships, etc.), manage stockpiles, and gain unlimited action points and airstrikes during the war.
-- **Diplomacy:** Increase your negotiating power with all foreign nations.
+
+Edit Rizia's resources, military, diplomacy, family relationships, and other campaign variables. The tab also includes a searchable **Exhaustive List** and the **War Support Mini Guide**, which collects the speech choices for the war address.
+
+### Neutral Lens Story
+
+Edit story-specific values, switches, relationships, correspondents, and sponsorships. Its **Exhaustive List** provides searchable access to additional Neutral Lens variables.
+
+### Save Browser
+
+The browser looks for `.json` saves whose names begin with `Active_`, `FinalSave_`, `ManualSave_`, `Autosave_`, or `TurnSave_`. By default, it checks:
+
+```text
+%USERPROFILE%\AppData\LocalLow\Torpor Games\Suzerain
+```
+
+Use **Set Save Directory** to choose a different folder. That folder is remembered and used as the default location when loading saves from the other tabs. The list can be sorted by modified date or name in either direction. Selecting a save loads it across the editors so you can switch between saves easily.
 
 ### Raw Save Editing
-- **Complete Variable Access:** Browse every primitive key-value pair stored in the save file's `variables` data.
-- **Search:** Filter variables by key to quickly find specific entries.
-- **Safe Input Types:** Edit boolean values (`true`/`false`) and numeric values only.
-- **Synchronized Tabs:** Changes made in the Base Game, Rizia DLC, and Raw Save Editing tabs are shared immediately.
-- **Warning:** Raw save editing is risky and can cause unexpected game behavior or corrupt a save. Always keep a backup.
 
-## How to Use
-1.  Download the latest `SuzerainSaveEditor.exe` from the [Releases](https://github.com/your-username/your-repo/releases) page.
-2.  Run the application.
-3.  Click **Load Save File** and navigate to your Suzerain save file.
-    -   Save files are typically located at: `%APPDATA%\..\LocalLow\Torpor Games\Suzerain`
-4.  Modify the desired values in the editor.
-5.  Click **Save Changes** to overwrite your save file or **Export As...** to create a new, modified save file.
+Browse and search the save's raw variables and edit supported boolean and numeric values. The Neutral Lens rating history array is also supported. Raw edits are shared with the structured editors. Use care: editing unlabelled variables can cause unexpected behavior or corrupt a save.
 
-The **Raw Save Editing** tab includes its own Load, Refresh, Save, and Export controls. Invalid raw values are rejected and marked for correction.
+Each structured tab has its own load, save, and export controls as well, so you can work from that tab independently.
 
-**Disclaimer:** Modifying save files can lead to unexpected game behavior. Always back up your original saves before editing.
+## Getting the app
+
+Download the Windows executable from the [GitHub Releases page](https://github.com/indoctrinatedrecluse/Suzerain-save-editor/releases). Release assets are published for Windows x64.
+
+## Build locally
+
+The project uses the **.NET 11 SDK** (pinned to `11.0.100` in `global.json`) and the .NET MAUI Windows workload. On Windows, run:
+
+```powershell
+.\build.ps1
+```
+
+Or use the shell script from Cygwin or Git Bash:
+
+```bash
+./build.sh
+```
+
+Both scripts restore, clean, and publish a Windows x64 executable to `bin/Release/net11.0-windows10.0.19041.0/win-x64/publish/SuzerainSaveEditor.exe`. Signing is optional; use `sign` or `nosign` as the script argument. A local `sign` build uses a temporary self-signed certificate.
 
 ## Release signing
 
-Windows release executables are Authenticode-signed with `signtool.exe` when signing configuration is supplied. If the signing values are missing, builds and releases continue normally without code signing.
+The GitHub release workflow runs when a `v*` tag is pushed. The tag must be annotated with either `sign` or `nosign` as its message. For signed releases, configure these GitHub repository secrets:
 
-For personal, testing, or internal releases, generate a self-signed certificate locally with:
+- `CODE_SIGNING_CERTIFICATE_BASE64`: Base64-encoded PFX certificate.
+- `CODE_SIGNING_CERTIFICATE_PASSWORD`: PFX password.
+- `CODE_SIGNING_TIMESTAMP_URL`: RFC 3161 timestamp URL.
+
+If signing credentials are not configured, a `sign` release falls back to an unsigned executable. A self-signed certificate does not establish public trust or remove Windows SmartScreen warnings; it is intended for testing or controlled distribution.
+
+To generate a self-signed certificate for local testing or to prepare signing secrets, run:
 
 ```powershell
 .\generate-code-signing-secrets.ps1 -CopyBase64ToClipboard
 ```
 
-The script prompts for a PFX password, creates a temporary self-signed code-signing certificate, and prints the values needed for these GitHub repository secrets:
-
-- `CODE_SIGNING_CERTIFICATE_BASE64`: Base64-encoded PFX certificate.
-- `CODE_SIGNING_CERTIFICATE_PASSWORD`: Password for the certificate.
-- `CODE_SIGNING_TIMESTAMP_URL`: RFC 3161 timestamp URL.
-
-Self-signed certificates do not establish public trust or remove Windows SmartScreen warnings. They are suitable for testing or controlled distribution, not general public releases. Never commit the generated PFX, password, Base64 output, or GitHub secret values.
-
-The local build scripts and GitHub Actions use `sign-windows-executable.ps1`. Signing is explicitly selected:
-
-```powershell
-.\build.ps1 sign
-.\build.ps1 nosign
-```
-
-The equivalent shell commands are:
-
-```bash
-./build.sh sign
-./build.sh nosign
-```
-
-For releases, use `push.ps1` with the version tag and required signing mode:
-
-```powershell
-.\push.ps1 v2.0.1 sign
-.\push.ps1 v2.0.1 nosign
-```
-
-The tag is annotated with the selected mode, and the release workflow reads it before building. For local builds, `sign` creates an ephemeral self-signed certificate. For GitHub releases, `sign` uses configured certificate secrets when available; if they are missing, the release proceeds unsigned. With `nosign`, signing is skipped.
+Never commit the generated PFX, password, Base64 certificate, or GitHub secret values.
