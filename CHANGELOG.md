@@ -1,5 +1,6 @@
 v2.1.0
 
+- Fixed the Windows single-file app so renaming its executable does not prevent startup.
 - Migrated the app to .NET 11 and updated the Windows release workflow and build scripts.
 - Fixed Cygwin and Git Bash builds by using stable LF line endings and Windows-compatible paths for code signing.
 

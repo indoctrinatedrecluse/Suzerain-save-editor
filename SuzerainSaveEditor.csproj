@@ -59,6 +59,7 @@
 		<PackageReference Include="CommunityToolkit.Maui" Version="17.0.0" />
 		<PackageReference Include="Microsoft.Maui.Controls" Version="11.0.10" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
+		<PackageReference Include="Microsoft.Windows.SDK.BuildTools.MSIX" Version="1.7.261119100" Condition="'$(TargetFramework)' == 'net11.0-windows10.0.19041.0'" PrivateAssets="all" />
 	</ItemGroup>
 
 </Project>
